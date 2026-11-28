@@ -11,7 +11,7 @@ export const spec: CardSpec = {
   words,
   title: ['BEST OF', 'THE REST'],
   tag: 'ITA · MLS',
-  record: '55-20',
+  record: '55-21',
   fan: { left: { crest: 'int' }, right: { crest: 'nsh' }, centers: ['fio', 'udi'], glows: ['rgba(0,82,165,0.8)', 'rgba(236,232,26,0.7)'] },
   picks: [
     {
