@@ -7,3 +7,7 @@
 - Inter 4-0 Genoa WON: Lautaro 29', Thuram 40' 54', Sucic pen 45+3'.
 - Cincinnati 1-0 Nashville LOST: Samuel Gidi volley 88'. Cincinnati win series 2-0; Nashville (77 pts, best record) out. Best of the Rest BUST.
 - Season 56-22 -> 57-23.
+- Everton 1-1 Liverpool WON (win or draw): Szoboszlai 5'; Frimpong OG 25'.
+- Fulham 1-2 Bournemouth LOST (Evanilson to score): Tavernier 21', Muniz pen 28' (FUL), Kluivert 62' (red 90+6'). Evanilson blank, streak ends at 6.
+- Udinese 1-0 Fiorentina LOST (3+ goals): Lovric 8'. Only Fiorentina's 2nd game under 3 goals in 13.
+- WEEKEND 3-5 legs (Leeds, Liverpool, Inter won); cards 0 of 3 (PL 2/4 bust, BotR 1/3 bust, POTW #6 lost). Season 55-20 -> 58-25. Pick of the Weekend 5-1.
