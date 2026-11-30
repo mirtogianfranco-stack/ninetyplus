@@ -1,0 +1,6 @@
+{"picks": [
+ {"card": "Midweek Premier League card", "label": "Liverpool to win v Sunderland", "league": "eng.1", "date": "20261202", "home": "Liverpool", "away": "Sunderland", "type": "win", "team": "home"},
+ {"card": "Midweek Premier League card", "label": "Chelsea v Palace 3+ goals", "league": "eng.1", "date": "20261202", "home": "Chelsea", "away": "Crystal Palace", "type": "goals_over", "n": 3},
+ {"card": "Midweek Premier League card", "label": "Bournemouth v Brighton both score", "league": "eng.1", "date": "20261202", "home": "Bournemouth", "away": "Brighton", "type": "btts"},
+ {"card": "Midweek Premier League card", "label": "Spurs win or draw v Fulham", "league": "eng.1", "date": "20261203", "home": "Tottenham", "away": "Fulham", "type": "win_or_draw", "team": "home"}
+]}
