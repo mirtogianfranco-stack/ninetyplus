@@ -1,0 +1,485 @@
+{
+ "words": [
+  {
+   "word": "Midweek",
+   "start": 0.03,
+   "end": 0.544
+  },
+  {
+   "word": "Premier",
+   "start": 0.564,
+   "end": 1.012
+  },
+  {
+   "word": "League",
+   "start": 1.032,
+   "end": 1.346
+  },
+  {
+   "word": "card,",
+   "start": 1.366,
+   "end": 1.68
+  },
+  {
+   "word": "and",
+   "start": 1.88,
+   "end": 2.096
+  },
+  {
+   "word": "still",
+   "start": 2.116,
+   "end": 2.491
+  },
+  {
+   "word": "no",
+   "start": 2.511,
+   "end": 2.806
+  },
+  {
+   "word": "City.",
+   "start": 2.826,
+   "end": 3.2
+  },
+  {
+   "word": "Sunderland",
+   "start": 3.46,
+   "end": 4.101
+  },
+  {
+   "word": "have",
+   "start": 4.121,
+   "end": 4.365
+  },
+  {
+   "word": "not",
+   "start": 4.385,
+   "end": 4.629
+  },
+  {
+   "word": "won",
+   "start": 4.649,
+   "end": 4.893
+  },
+  {
+   "word": "away",
+   "start": 4.913,
+   "end": 5.223
+  },
+  {
+   "word": "all",
+   "start": 5.243,
+   "end": 5.488
+  },
+  {
+   "word": "season,",
+   "start": 5.508,
+   "end": 5.95
+  },
+  {
+   "word": "and",
+   "start": 6.15,
+   "end": 6.323
+  },
+  {
+   "word": "Liverpool",
+   "start": 6.343,
+   "end": 6.965
+  },
+  {
+   "word": "just",
+   "start": 6.985,
+   "end": 7.35
+  },
+  {
+   "word": "beat",
+   "start": 7.37,
+   "end": 7.672
+  },
+  {
+   "word": "United",
+   "start": 7.692,
+   "end": 8.314
+  },
+  {
+   "word": "four",
+   "start": 8.334,
+   "end": 8.571
+  },
+  {
+   "word": "nil",
+   "start": 8.591,
+   "end": 8.828
+  },
+  {
+   "word": "at",
+   "start": 8.848,
+   "end": 8.956
+  },
+  {
+   "word": "Anfield.",
+   "start": 8.976,
+   "end": 9.47
+  },
+  {
+   "word": "Liverpool",
+   "start": 9.67,
+   "end": 10.368
+  },
+  {
+   "word": "to",
+   "start": 10.388,
+   "end": 10.583
+  },
+  {
+   "word": "win.",
+   "start": 10.603,
+   "end": 10.87
+  },
+  {
+   "word": "Crystal",
+   "start": 11.13,
+   "end": 11.646
+  },
+  {
+   "word": "Palace",
+   "start": 11.666,
+   "end": 12.048
+  },
+  {
+   "word": "have",
+   "start": 12.068,
+   "end": 12.316
+  },
+  {
+   "word": "conceded",
+   "start": 12.336,
+   "end": 12.986
+  },
+  {
+   "word": "thirty",
+   "start": 13.006,
+   "end": 13.388
+  },
+  {
+   "word": "goals,",
+   "start": 13.408,
+   "end": 13.79
+  },
+  {
+   "word": "the",
+   "start": 13.99,
+   "end": 14.114
+  },
+  {
+   "word": "most",
+   "start": 14.134,
+   "end": 14.548
+  },
+  {
+   "word": "in",
+   "start": 14.568,
+   "end": 14.764
+  },
+  {
+   "word": "the",
+   "start": 14.784,
+   "end": 14.909
+  },
+  {
+   "word": "league,",
+   "start": 14.929,
+   "end": 15.27
+  },
+  {
+   "word": "and",
+   "start": 15.47,
+   "end": 15.651
+  },
+  {
+   "word": "Chelsea",
+   "start": 15.671,
+   "end": 16.188
+  },
+  {
+   "word": "home",
+   "start": 16.208,
+   "end": 16.523
+  },
+  {
+   "word": "games",
+   "start": 16.543,
+   "end": 16.925
+  },
+  {
+   "word": "average",
+   "start": 16.945,
+   "end": 17.394
+  },
+  {
+   "word": "over",
+   "start": 17.414,
+   "end": 17.73
+  },
+  {
+   "word": "four",
+   "start": 17.75,
+   "end": 17.998
+  },
+  {
+   "word": "goals.",
+   "start": 18.018,
+   "end": 18.4
+  },
+  {
+   "word": "Chelsea",
+   "start": 18.6,
+   "end": 19.168
+  },
+  {
+   "word": "and",
+   "start": 19.188,
+   "end": 19.389
+  },
+  {
+   "word": "Palace,",
+   "start": 19.409,
+   "end": 19.83
+  },
+  {
+   "word": "three",
+   "start": 20.03,
+   "end": 20.366
+  },
+  {
+   "word": "plus",
+   "start": 20.386,
+   "end": 20.722
+  },
+  {
+   "word": "goals.",
+   "start": 20.742,
+   "end": 21.15
+  },
+  {
+   "word": "Fulham",
+   "start": 21.41,
+   "end": 21.771
+  },
+  {
+   "word": "have",
+   "start": 21.791,
+   "end": 22.026
+  },
+  {
+   "word": "scored",
+   "start": 22.046,
+   "end": 22.407
+  },
+  {
+   "word": "four",
+   "start": 22.427,
+   "end": 22.661
+  },
+  {
+   "word": "goals",
+   "start": 22.681,
+   "end": 23.042
+  },
+  {
+   "word": "in",
+   "start": 23.062,
+   "end": 23.233
+  },
+  {
+   "word": "six",
+   "start": 23.253,
+   "end": 23.551
+  },
+  {
+   "word": "away",
+   "start": 23.571,
+   "end": 23.869
+  },
+  {
+   "word": "games.",
+   "start": 23.889,
+   "end": 24.25
+  },
+  {
+   "word": "Tottenham,",
+   "start": 24.45,
+   "end": 25.14
+  },
+  {
+   "word": "win",
+   "start": 25.34,
+   "end": 25.691
+  },
+  {
+   "word": "or",
+   "start": 25.711,
+   "end": 25.876
+  },
+  {
+   "word": "draw.",
+   "start": 25.896,
+   "end": 26.34
+  },
+  {
+   "word": "Brighton",
+   "start": 26.6,
+   "end": 27.049
+  },
+  {
+   "word": "have",
+   "start": 27.069,
+   "end": 27.284
+  },
+  {
+   "word": "scored",
+   "start": 27.304,
+   "end": 27.636
+  },
+  {
+   "word": "twenty",
+   "start": 27.656,
+   "end": 28.047
+  },
+  {
+   "word": "six,",
+   "start": 28.067,
+   "end": 28.34
+  },
+  {
+   "word": "the",
+   "start": 28.54,
+   "end": 28.664
+  },
+  {
+   "word": "most",
+   "start": 28.684,
+   "end": 29.098
+  },
+  {
+   "word": "in",
+   "start": 29.118,
+   "end": 29.314
+  },
+  {
+   "word": "the",
+   "start": 29.334,
+   "end": 29.459
+  },
+  {
+   "word": "league,",
+   "start": 29.479,
+   "end": 29.82
+  },
+  {
+   "word": "and",
+   "start": 30.02,
+   "end": 30.206
+  },
+  {
+   "word": "Bournemouth",
+   "start": 30.226,
+   "end": 30.825
+  },
+  {
+   "word": "have",
+   "start": 30.845,
+   "end": 31.1
+  },
+  {
+   "word": "scored",
+   "start": 31.12,
+   "end": 31.513
+  },
+  {
+   "word": "in",
+   "start": 31.533,
+   "end": 31.719
+  },
+  {
+   "word": "eleven",
+   "start": 31.739,
+   "end": 32.2
+  },
+  {
+   "word": "of",
+   "start": 32.22,
+   "end": 32.338
+  },
+  {
+   "word": "twelve.",
+   "start": 32.358,
+   "end": 32.75
+  },
+  {
+   "word": "Bournemouth",
+   "start": 32.95,
+   "end": 33.556
+  },
+  {
+   "word": "and",
+   "start": 33.576,
+   "end": 33.764
+  },
+  {
+   "word": "Brighton,",
+   "start": 33.784,
+   "end": 34.32
+  },
+  {
+   "word": "both",
+   "start": 34.52,
+   "end": 34.866
+  },
+  {
+   "word": "teams",
+   "start": 34.886,
+   "end": 35.304
+  },
+  {
+   "word": "score.",
+   "start": 35.324,
+   "end": 35.67
+  },
+  {
+   "word": "Which",
+   "start": 35.93,
+   "end": 36.21
+  },
+  {
+   "word": "leg",
+   "start": 36.23,
+   "end": 36.45
+  },
+  {
+   "word": "breaks",
+   "start": 36.47,
+   "end": 36.87
+  },
+  {
+   "word": "first?",
+   "start": 36.89,
+   "end": 37.23
+  },
+  {
+   "word": "Comment",
+   "start": 37.43,
+   "end": 37.95
+  },
+  {
+   "word": "your",
+   "start": 37.97,
+   "end": 38.181
+  },
+  {
+   "word": "pick.",
+   "start": 38.201,
+   "end": 38.49
+  }
+ ],
+ "duration": 38.71
+}
