@@ -1,0 +1,20 @@
+ 1 Arsenal                12 9-2-1 19-9  pts 29 | H 5-1-0 12-4 | A 4-1-1 7-5 | last5 WWWDD | btts 4 3+ 6 cs 7 fts 1
+ 2 Manchester City        12 7-2-3 24-16 pts 23 | H 4-1-1 12-8 | A 3-1-2 12-8 | last5 LLLDD | btts 8 3+ 8 cs 3 fts 1
+ 3 Brighton & Hove Albion 12 7-1-4 26-10 pts 22 | H 4-1-1 15-2 | A 3-0-3 11-8 | last5 LWWLL | btts 2 3+ 5 cs 7 fts 3
+ 4 Liverpool              12 6-4-2 19-11 pts 22 | H 2-2-2 8-6 | A 4-2-0 11-5 | last5 WLWWD | btts 5 3+ 6 cs 5 fts 3
+ 5 AFC Bournemouth        12 6-3-3 20-15 pts 21 | H 3-2-1 9-4 | A 3-1-2 11-11 | last5 WWWWW | btts 7 3+ 7 cs 4 fts 1
+ 6 Brentford              12 5-5-2 24-11 pts 20 | H 4-1-1 14-3 | A 1-4-1 10-8 | last5 DWLWW | btts 6 3+ 7 cs 5 fts 1
+ 7 Leeds United           12 5-5-2 17-9  pts 20 | H 3-3-0 10-3 | A 2-2-2 7-6 | last5 DLWWW | btts 6 3+ 4 cs 5 fts 3
+ 8 Tottenham Hotspur      12 5-3-4 14-11 pts 18 | H 3-1-2 9-6 | A 2-2-2 5-5 | last5 WWLWW | btts 3 3+ 3 cs 6 fts 5
+ 9 Hull City              12 4-5-3 16-13 pts 17 | H 2-4-0 9-5 | A 2-1-3 7-8 | last5 DDLWW | btts 6 3+ 5 cs 4 fts 3
+10 Everton                12 4-5-3 13-15 pts 17 | H 3-2-1 9-6 | A 1-3-2 4-9 | last5 LWWLD | btts 5 3+ 4 cs 4 fts 4
+11 Chelsea                12 5-1-6 22-23 pts 16 | H 3-1-2 14-12 | A 2-0-4 8-11 | last5 LWLLL | btts 7 3+ 8 cs 2 fts 3
+12 Newcastle United       12 4-4-4 16-18 pts 16 | H 1-3-2 8-9 | A 3-1-2 8-9 | last5 WLDDW | btts 7 3+ 6 cs 3 fts 2
+13 Aston Villa            12 3-6-3 16-19 pts 15 | H 1-3-2 6-7 | A 2-3-1 10-12 | last5 WDDDD | btts 7 3+ 7 cs 3 fts 4
+14 Nottingham Forest      12 3-3-6 12-17 pts 12 | H 2-1-3 6-6 | A 1-2-3 6-11 | last5 DLWLW | btts 6 3+ 5 cs 1 fts 6
+15 Ipswich Town           12 3-3-6 17-24 pts 12 | H 2-2-2 8-9 | A 1-1-4 9-15 | last5 DDLLD | btts 9 3+ 8 cs 0 fts 3
+16 Coventry City          12 4-0-8 13-24 pts 12 | H 3-0-3 10-11 | A 1-0-5 3-13 | last5 LWLWL | btts 5 3+ 8 cs 1 fts 6
+17 Fulham                 12 2-5-5 12-15 pts 11 | H 1-2-3 8-10 | A 1-3-2 4-5 | last5 WDDDL | btts 8 3+ 4 cs 3 fts 2
+18 Sunderland             12 2-3-7  8-19 pts  9 | H 2-1-3 2-6 | A 0-2-4 6-13 | last5 DLWDL | btts 4 3+ 3 cs 4 fts 6
+19 Manchester United      12 1-5-6 14-27 pts  8 | H 1-2-3 10-15 | A 0-3-3 4-12 | last5 LLDLL | btts 6 3+ 6 cs 0 fts 6
+20 Crystal Palace         12 2-1-9 14-30 pts  7 | H 1-0-5 9-16 | A 1-1-4 5-14 | last5 LLLLL | btts 7 3+ 8 cs 1 fts 5

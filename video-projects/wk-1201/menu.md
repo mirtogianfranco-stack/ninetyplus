@@ -1,0 +1,11 @@
+# Midweek PL menu, Tue 1 - Thu 3 Dec 2026 (ET). Source: ESPN eng.1 through 30 Nov (form_eng.1.json, table_eng.1.txt, scorers_eng.1.txt).
+- Hull v Forest, Wed 2:30 PM: Hull win or draw. Hull home 2-4-0 (unbeaten 6/6).
+- Spurs v Fulham, Thu 3:00 PM: 2 goals or fewer. Fulham away <=2 in 5/6 (1-0, 0-0, 2-1, 0-1, 1-1, 1-1); Spurs home 4/6.
+- Newcastle v Man Utd, Wed 3:15 PM: Newcastle win or draw. United away 0-3-3, no away win; LLDLL.
+- Coventry v Ipswich, Tue 3:00 PM: BTTS / 3+ goals. Ipswich 0 clean sheets in 12, BTTS 9/12; both 3+ in 4/6 (home/away).
+- Bournemouth v Brighton, Wed 3:15 PM: Bournemouth win or draw (won last 6, home 3-2-1) / 2 or fewer (Bournemouth home <=2 in 5/6).
+- Liverpool v Sunderland, Wed 2:30 PM: Liverpool win or draw (Sunderland away 0-2-4). Liverpool to win riskier (home 2-2-2).
+- Chelsea v Palace, Wed 2:30 PM: 3+ goals (Chelsea home 4/6, 26 goals in 6). Palace lost 5 straight. (No Chelsea result pick.)
+- Brentford v Arsenal, Wed 3:15 PM: Arsenal win or draw (away 4-1-1, 7 clean sheets) - Brentford home 4-1-1, so risky.
+- Skip: Man City v Leeds (City winless in 5, LLLDD), Villa v Everton (both draw-heavy).
+- Scorers: McBurnie (Hull) v Forest - 5 goals, scored in 4 of Hull's last 5. Isak v Sunderland (7, scored in 6/12). Haaland v Leeds (10, 8/12) - City.
