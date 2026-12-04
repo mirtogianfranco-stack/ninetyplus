@@ -1,0 +1,18 @@
+ 1 Borussia Dortmund      11 7-3-1 18-9  pts 24 | H 4-1-1 11-5 | A 3-2-0 7-4 | last5 WDWWL | btts 5 3+ 6 cs 6 fts 1
+ 2 Bayern Munich          11 6-5-0 30-10 pts 23 | H 3-2-0 21-5 | A 3-3-0 9-5 | last5 WDWDD | btts 8 3+ 8 cs 3 fts 2
+ 3 SC Freiburg            11 7-2-2 23-12 pts 23 | H 4-1-1 16-7 | A 3-1-1 7-5 | last5 LWWWD | btts 7 3+ 8 cs 4 fts 0
+ 4 RB Leipzig             11 7-1-3 34-16 pts 22 | H 5-0-0 23-2 | A 2-1-3 11-14 | last5 WWWWD | btts 5 3+ 9 cs 5 fts 1
+ 5 Bayer Leverkusen       11 7-1-3 26-18 pts 22 | H 4-0-1 14-5 | A 3-1-2 12-13 | last5 LLWWW | btts 7 3+ 10 cs 3 fts 1
+ 6 Werder Bremen          11 5-4-2 24-18 pts 19 | H 4-2-0 17-8 | A 1-2-2 7-10 | last5 WWLWD | btts 8 3+ 8 cs 2 fts 1
+ 7 Eintracht Frankfurt    11 4-4-3 18-22 pts 16 | H 3-1-1 8-7 | A 1-3-2 10-15 | last5 LWDWD | btts 7 3+ 8 cs 2 fts 2
+ 8 FC Augsburg            11 4-3-4 27-21 pts 15 | H 2-3-1 12-8 | A 2-0-3 15-13 | last5 DLLWW | btts 9 3+ 10 cs 2 fts 0
+ 9 VfB Stuttgart          11 4-2-5 17-17 pts 14 | H 2-1-2 9-7 | A 2-1-3 8-10 | last5 LWWDD | btts 6 3+ 6 cs 3 fts 3
+10 FC Cologne             11 3-4-4 16-15 pts 13 | H 3-2-1 12-6 | A 0-2-3 4-9 | last5 DDLDW | btts 8 3+ 6 cs 2 fts 2
+11 SC Paderborn 07        11 3-4-4 16-16 pts 13 | H 3-1-2 14-7 | A 0-3-2 2-9 | last5 WDDLW | btts 4 3+ 6 cs 3 fts 6
+12 Mainz                  11 4-1-6 21-23 pts 13 | H 1-1-4 9-13 | A 3-0-2 12-10 | last5 LLLLW | btts 8 3+ 9 cs 3 fts 1
+13 SV Elversberg          11 4-1-6 17-24 pts 13 | H 3-0-2 12-9 | A 1-1-4 5-15 | last5 LWLLL | btts 6 3+ 8 cs 1 fts 5
+14 Hamburg SV             11 4-1-6 10-24 pts 13 | H 3-1-1 6-7 | A 1-0-5 4-17 | last5 LLWLD | btts 4 3+ 7 cs 2 fts 6
+15 TSG Hoffenheim         11 4-0-7 16-22 pts 12 | H 3-0-3 11-12 | A 1-0-4 5-10 | last5 WLWLL | btts 7 3+ 9 cs 1 fts 3
+16 Schalke 04             11 1-4-6  6-19 pts  7 | H 0-3-2 0-3 | A 1-1-4 6-16 | last5 DLLDL | btts 4 3+ 5 cs 4 fts 7
+17 1. FC Union Berlin     11 1-4-6  9-28 pts  7 | H 1-3-2 7-12 | A 0-1-4 2-16 | last5 DDLLL | btts 6 3+ 6 cs 2 fts 4
+18 Borussia Mönchengladba 11 1-2-8 15-29 pts  5 | H 0-1-4 7-11 | A 1-1-4 8-18 | last5 WDLLD | btts 7 3+ 9 cs 1 fts 4

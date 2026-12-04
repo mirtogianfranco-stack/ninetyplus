@@ -1,0 +1,43 @@
+eng.1 Sat 7:30 AM | Chelsea v Liverpool 
+eng.1 Sat 10:00 AM | AFC Bournemouth v Hull City 
+eng.1 Sat 10:00 AM | Aston Villa v Crystal Palace 
+eng.1 Sat 10:00 AM | Leeds United v Ipswich Town 
+eng.1 Sat 10:00 AM | Manchester United v Coventry City 
+eng.1 Sat 12:30 PM | Nottingham Forest v Brighton & Hove Albion 
+eng.1 Sat 3:00 PM | Brentford v Manchester City 
+eng.1 Sun 9:00 AM | Everton v Fulham 
+eng.1 Sun 9:00 AM | Newcastle United v Sunderland 
+eng.1 Sun 11:30 AM | Tottenham Hotspur v Arsenal 
+esp.1 Fri 3:00 PM | Alavés v Espanyol 
+esp.1 Sat 8:00 AM | Racing Santander v Deportivo 
+esp.1 Sat 10:15 AM | Rayo Vallecano v Levante 
+esp.1 Sat 12:30 PM | Villarreal v Real Sociedad 
+esp.1 Sat 3:00 PM | Barcelona v Celta Vigo 
+esp.1 Sun 8:00 AM | Osasuna v Elche 
+esp.1 Sun 10:15 AM | Athletic Club v Real Madrid 
+esp.1 Sun 12:30 PM | Getafe v Valencia 
+esp.1 Sun 3:00 PM | Atlético Madrid v Real Betis 
+esp.1 Mon 3:00 PM | Sevilla v Málaga 
+ger.1 Fri 2:30 PM | Bayern Munich v SC Paderborn 07 
+ger.1 Sat 9:30 AM | 1. FC Union Berlin v Hamburg SV 
+ger.1 Sat 9:30 AM | Bayer Leverkusen v Borussia Mönchengladbach 
+ger.1 Sat 9:30 AM | FC Augsburg v FC Cologne 
+ger.1 Sat 9:30 AM | RB Leipzig v Mainz 
+ger.1 Sat 9:30 AM | SC Freiburg v TSG Hoffenheim 
+ger.1 Sat 12:30 PM | Eintracht Frankfurt v Werder Bremen 
+ger.1 Sun 9:30 AM | Schalke 04 v Borussia Dortmund 
+ger.1 Sun 11:30 AM | SV Elversberg v VfB Stuttgart 
+ita.1 Fri 2:45 PM | Bologna v AS Roma 
+ita.1 Sat 9:00 AM | Monza v Como 
+ita.1 Sat 12:00 PM | Frosinone v Internazionale 
+ita.1 Sat 2:45 PM | Napoli v Lecce 
+ita.1 Sun 6:30 AM | Genoa v Torino 
+ita.1 Sun 9:00 AM | Lazio v Atalanta 
+ita.1 Sun 12:00 PM | Juventus v Udinese 
+ita.1 Sun 2:45 PM | AC Milan v Parma 
+ita.1 Mon 12:30 PM | Venezia v Sassuolo 
+ita.1 Mon 2:45 PM | Fiorentina v Cagliari 
+usa.1 Sat 7:30 PM | New England Revolution v Columbus Crew 
+usa.1 Sun 12:00 PM | Charlotte FC v FC Cincinnati 
+usa.1 Sun 3:30 PM | FC Dallas v St. Louis CITY SC 
+usa.1 Sun 6:30 PM | Vancouver Whitecaps v San Jose Earthquakes 
