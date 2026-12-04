@@ -1,0 +1,315 @@
+{
+ "words": [
+  {
+   "word": "Pick",
+   "start": 0.03,
+   "end": 0.318
+  },
+  {
+   "word": "of",
+   "start": 0.338,
+   "end": 0.471
+  },
+  {
+   "word": "the",
+   "start": 0.491,
+   "end": 0.625
+  },
+  {
+   "word": "weekend,",
+   "start": 0.645,
+   "end": 1.24
+  },
+  {
+   "word": "number",
+   "start": 1.44,
+   "end": 1.86
+  },
+  {
+   "word": "seven,",
+   "start": 1.88,
+   "end": 2.3
+  },
+  {
+   "word": "and",
+   "start": 2.5,
+   "end": 2.664
+  },
+  {
+   "word": "we",
+   "start": 2.684,
+   "end": 2.849
+  },
+  {
+   "word": "go",
+   "start": 2.869,
+   "end": 3.095
+  },
+  {
+   "word": "back",
+   "start": 3.115,
+   "end": 3.341
+  },
+  {
+   "word": "to",
+   "start": 3.361,
+   "end": 3.525
+  },
+  {
+   "word": "what",
+   "start": 3.545,
+   "end": 3.771
+  },
+  {
+   "word": "works.",
+   "start": 3.791,
+   "end": 4.14
+  },
+  {
+   "word": "AC",
+   "start": 4.4,
+   "end": 4.846
+  },
+  {
+   "word": "Milan",
+   "start": 4.866,
+   "end": 5.246
+  },
+  {
+   "word": "have",
+   "start": 5.266,
+   "end": 5.512
+  },
+  {
+   "word": "won",
+   "start": 5.532,
+   "end": 5.779
+  },
+  {
+   "word": "five",
+   "start": 5.799,
+   "end": 6.111
+  },
+  {
+   "word": "of",
+   "start": 6.131,
+   "end": 6.245
+  },
+  {
+   "word": "their",
+   "start": 6.265,
+   "end": 6.444
+  },
+  {
+   "word": "six",
+   "start": 6.464,
+   "end": 6.777
+  },
+  {
+   "word": "home",
+   "start": 6.797,
+   "end": 7.11
+  },
+  {
+   "word": "games,",
+   "start": 7.13,
+   "end": 7.51
+  },
+  {
+   "word": "and",
+   "start": 7.71,
+   "end": 7.938
+  },
+  {
+   "word": "scored",
+   "start": 7.958,
+   "end": 8.432
+  },
+  {
+   "word": "eighteen.",
+   "start": 8.452,
+   "end": 9.01
+  },
+  {
+   "word": "Parma",
+   "start": 9.27,
+   "end": 9.632
+  },
+  {
+   "word": "have",
+   "start": 9.652,
+   "end": 9.887
+  },
+  {
+   "word": "lost",
+   "start": 9.907,
+   "end": 10.205
+  },
+  {
+   "word": "five",
+   "start": 10.225,
+   "end": 10.524
+  },
+  {
+   "word": "of",
+   "start": 10.544,
+   "end": 10.651
+  },
+  {
+   "word": "six",
+   "start": 10.671,
+   "end": 10.969
+  },
+  {
+   "word": "away",
+   "start": 10.989,
+   "end": 11.288
+  },
+  {
+   "word": "games,",
+   "start": 11.308,
+   "end": 11.67
+  },
+  {
+   "word": "and",
+   "start": 11.87,
+   "end": 12.072
+  },
+  {
+   "word": "they",
+   "start": 12.092,
+   "end": 12.294
+  },
+  {
+   "word": "sit",
+   "start": 12.314,
+   "end": 12.59
+  },
+  {
+   "word": "nineteenth.",
+   "start": 12.61,
+   "end": 13.33
+  },
+  {
+   "word": "Milan",
+   "start": 13.59,
+   "end": 14.003
+  },
+  {
+   "word": "have",
+   "start": 14.023,
+   "end": 14.291
+  },
+  {
+   "word": "won",
+   "start": 14.311,
+   "end": 14.58
+  },
+  {
+   "word": "four",
+   "start": 14.6,
+   "end": 14.869
+  },
+  {
+   "word": "in",
+   "start": 14.889,
+   "end": 15.085
+  },
+  {
+   "word": "a",
+   "start": 15.105,
+   "end": 15.301
+  },
+  {
+   "word": "row.",
+   "start": 15.321,
+   "end": 15.59
+  },
+  {
+   "word": "AC",
+   "start": 15.79,
+   "end": 16.298
+  },
+  {
+   "word": "Milan",
+   "start": 16.318,
+   "end": 16.752
+  },
+  {
+   "word": "to",
+   "start": 16.772,
+   "end": 16.978
+  },
+  {
+   "word": "win.",
+   "start": 16.998,
+   "end": 17.28
+  },
+  {
+   "word": "Pick",
+   "start": 17.54,
+   "end": 17.823
+  },
+  {
+   "word": "of",
+   "start": 17.843,
+   "end": 17.974
+  },
+  {
+   "word": "the",
+   "start": 17.994,
+   "end": 18.125
+  },
+  {
+   "word": "weekend",
+   "start": 18.145,
+   "end": 18.731
+  },
+  {
+   "word": "is",
+   "start": 18.751,
+   "end": 18.882
+  },
+  {
+   "word": "five",
+   "start": 18.902,
+   "end": 19.26
+  },
+  {
+   "word": "and",
+   "start": 19.28,
+   "end": 19.487
+  },
+  {
+   "word": "one.",
+   "start": 19.507,
+   "end": 19.79
+  },
+  {
+   "word": "Riding",
+   "start": 19.99,
+   "end": 20.498
+  },
+  {
+   "word": "with",
+   "start": 20.518,
+   "end": 20.724
+  },
+  {
+   "word": "us?",
+   "start": 20.744,
+   "end": 20.95
+  },
+  {
+   "word": "Comment",
+   "start": 21.15,
+   "end": 21.647
+  },
+  {
+   "word": "below.",
+   "start": 21.667,
+   "end": 22.09
+  }
+ ],
+ "duration": 22.31
+}
