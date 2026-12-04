@@ -1,0 +1,5 @@
+{"picks": [
+ {"card": "Premier League card", "label": "Villa to win v Palace", "league": "eng.1", "date": "20261205", "home": "Aston Villa", "away": "Crystal Palace", "type": "win", "team": "home"},
+ {"card": "Premier League card", "label": "Newcastle win or draw v Sunderland", "league": "eng.1", "date": "20261206", "home": "Newcastle", "away": "Sunderland", "type": "win_or_draw", "team": "home"},
+ {"card": "Premier League card", "label": "Spurs v Arsenal 2 goals or fewer", "league": "eng.1", "date": "20261206", "home": "Tottenham", "away": "Arsenal", "type": "goals_under", "n": 2}
+]}
