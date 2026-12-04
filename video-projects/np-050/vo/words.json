@@ -1,0 +1,375 @@
+{
+ "words": [
+  {
+   "word": "Premier",
+   "start": 0.03,
+   "end": 0.508
+  },
+  {
+   "word": "League",
+   "start": 0.528,
+   "end": 0.864
+  },
+  {
+   "word": "card,",
+   "start": 0.884,
+   "end": 1.22
+  },
+  {
+   "word": "and",
+   "start": 1.42,
+   "end": 1.6
+  },
+  {
+   "word": "the",
+   "start": 1.62,
+   "end": 1.733
+  },
+  {
+   "word": "worst",
+   "start": 1.753,
+   "end": 2.132
+  },
+  {
+   "word": "team",
+   "start": 2.152,
+   "end": 2.465
+  },
+  {
+   "word": "in",
+   "start": 2.485,
+   "end": 2.665
+  },
+  {
+   "word": "the",
+   "start": 2.685,
+   "end": 2.798
+  },
+  {
+   "word": "league",
+   "start": 2.818,
+   "end": 3.131
+  },
+  {
+   "word": "is",
+   "start": 3.151,
+   "end": 3.264
+  },
+  {
+   "word": "on",
+   "start": 3.284,
+   "end": 3.464
+  },
+  {
+   "word": "the",
+   "start": 3.484,
+   "end": 3.597
+  },
+  {
+   "word": "road.",
+   "start": 3.617,
+   "end": 3.93
+  },
+  {
+   "word": "Crystal",
+   "start": 4.19,
+   "end": 4.691
+  },
+  {
+   "word": "Palace",
+   "start": 4.711,
+   "end": 5.082
+  },
+  {
+   "word": "have",
+   "start": 5.102,
+   "end": 5.342
+  },
+  {
+   "word": "lost",
+   "start": 5.362,
+   "end": 5.668
+  },
+  {
+   "word": "seven",
+   "start": 5.688,
+   "end": 6.059
+  },
+  {
+   "word": "in",
+   "start": 6.079,
+   "end": 6.254
+  },
+  {
+   "word": "a",
+   "start": 6.274,
+   "end": 6.449
+  },
+  {
+   "word": "row,",
+   "start": 6.469,
+   "end": 6.71
+  },
+  {
+   "word": "and",
+   "start": 6.91,
+   "end": 7.11
+  },
+  {
+   "word": "conceded",
+   "start": 7.13,
+   "end": 7.842
+  },
+  {
+   "word": "more",
+   "start": 7.862,
+   "end": 8.135
+  },
+  {
+   "word": "than",
+   "start": 8.155,
+   "end": 8.354
+  },
+  {
+   "word": "anyone.",
+   "start": 8.374,
+   "end": 8.94
+  },
+  {
+   "word": "Aston",
+   "start": 9.14,
+   "end": 9.633
+  },
+  {
+   "word": "Villa",
+   "start": 9.653,
+   "end": 10.061
+  },
+  {
+   "word": "to",
+   "start": 10.081,
+   "end": 10.318
+  },
+  {
+   "word": "win.",
+   "start": 10.338,
+   "end": 10.66
+  },
+  {
+   "word": "Sunderland",
+   "start": 10.92,
+   "end": 11.555
+  },
+  {
+   "word": "have",
+   "start": 11.575,
+   "end": 11.817
+  },
+  {
+   "word": "not",
+   "start": 11.837,
+   "end": 12.079
+  },
+  {
+   "word": "won",
+   "start": 12.099,
+   "end": 12.342
+  },
+  {
+   "word": "away",
+   "start": 12.362,
+   "end": 12.669
+  },
+  {
+   "word": "all",
+   "start": 12.689,
+   "end": 12.931
+  },
+  {
+   "word": "season.",
+   "start": 12.951,
+   "end": 13.39
+  },
+  {
+   "word": "Newcastle,",
+   "start": 13.59,
+   "end": 14.35
+  },
+  {
+   "word": "win",
+   "start": 14.55,
+   "end": 14.901
+  },
+  {
+   "word": "or",
+   "start": 14.921,
+   "end": 15.086
+  },
+  {
+   "word": "draw.",
+   "start": 15.106,
+   "end": 15.55
+  },
+  {
+   "word": "Five",
+   "start": 15.81,
+   "end": 16.142
+  },
+  {
+   "word": "of",
+   "start": 16.162,
+   "end": 16.282
+  },
+  {
+   "word": "Tottenham's",
+   "start": 16.302,
+   "end": 16.915
+  },
+  {
+   "word": "seven",
+   "start": 16.935,
+   "end": 17.337
+  },
+  {
+   "word": "home",
+   "start": 17.357,
+   "end": 17.688
+  },
+  {
+   "word": "games,",
+   "start": 17.708,
+   "end": 18.11
+  },
+  {
+   "word": "and",
+   "start": 18.31,
+   "end": 18.514
+  },
+  {
+   "word": "five",
+   "start": 18.534,
+   "end": 18.888
+  },
+  {
+   "word": "of",
+   "start": 18.908,
+   "end": 19.037
+  },
+  {
+   "word": "Arsenal's",
+   "start": 19.057,
+   "end": 19.71
+  },
+  {
+   "word": "seven",
+   "start": 19.73,
+   "end": 20.158
+  },
+  {
+   "word": "away",
+   "start": 20.178,
+   "end": 20.532
+  },
+  {
+   "word": "games,",
+   "start": 20.552,
+   "end": 20.98
+  },
+  {
+   "word": "had",
+   "start": 21.18,
+   "end": 21.465
+  },
+  {
+   "word": "two",
+   "start": 21.485,
+   "end": 21.771
+  },
+  {
+   "word": "goals",
+   "start": 21.791,
+   "end": 22.229
+  },
+  {
+   "word": "or",
+   "start": 22.249,
+   "end": 22.382
+  },
+  {
+   "word": "fewer.",
+   "start": 22.402,
+   "end": 22.84
+  },
+  {
+   "word": "Tottenham",
+   "start": 23.04,
+   "end": 23.694
+  },
+  {
+   "word": "and",
+   "start": 23.714,
+   "end": 23.946
+  },
+  {
+   "word": "Arsenal,",
+   "start": 23.966,
+   "end": 24.62
+  },
+  {
+   "word": "two",
+   "start": 24.82,
+   "end": 25.129
+  },
+  {
+   "word": "goals",
+   "start": 25.149,
+   "end": 25.622
+  },
+  {
+   "word": "or",
+   "start": 25.642,
+   "end": 25.787
+  },
+  {
+   "word": "fewer.",
+   "start": 25.807,
+   "end": 26.28
+  },
+  {
+   "word": "Which",
+   "start": 26.54,
+   "end": 26.82
+  },
+  {
+   "word": "leg",
+   "start": 26.84,
+   "end": 27.06
+  },
+  {
+   "word": "breaks",
+   "start": 27.08,
+   "end": 27.48
+  },
+  {
+   "word": "first?",
+   "start": 27.5,
+   "end": 27.84
+  },
+  {
+   "word": "Comment",
+   "start": 28.04,
+   "end": 28.56
+  },
+  {
+   "word": "your",
+   "start": 28.58,
+   "end": 28.791
+  },
+  {
+   "word": "pick.",
+   "start": 28.811,
+   "end": 29.1
+  }
+ ],
+ "duration": 29.32
+}
