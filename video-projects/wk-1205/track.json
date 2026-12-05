@@ -1,5 +1,64 @@
-{"picks": [
- {"card": "Premier League card", "label": "Villa to win v Palace", "league": "eng.1", "date": "20261205", "home": "Aston Villa", "away": "Crystal Palace", "type": "win", "team": "home"},
- {"card": "Premier League card", "label": "Newcastle win or draw v Sunderland", "league": "eng.1", "date": "20261206", "home": "Newcastle", "away": "Sunderland", "type": "win_or_draw", "team": "home"},
- {"card": "Premier League card", "label": "Spurs v Arsenal 2 goals or fewer", "league": "eng.1", "date": "20261206", "home": "Tottenham", "away": "Arsenal", "type": "goals_under", "n": 2}
-]}
+{
+ "picks": [
+  {
+   "card": "Premier League card",
+   "label": "Villa to win v Palace",
+   "league": "eng.1",
+   "date": "20261205",
+   "home": "Aston Villa",
+   "away": "Crystal Palace",
+   "type": "win",
+   "team": "home"
+  },
+  {
+   "card": "Premier League card",
+   "label": "Newcastle win or draw v Sunderland",
+   "league": "eng.1",
+   "date": "20261206",
+   "home": "Newcastle",
+   "away": "Sunderland",
+   "type": "win_or_draw",
+   "team": "home"
+  },
+  {
+   "card": "Premier League card",
+   "label": "Spurs v Arsenal 2 goals or fewer",
+   "league": "eng.1",
+   "date": "20261206",
+   "home": "Tottenham",
+   "away": "Arsenal",
+   "type": "goals_under",
+   "n": 2
+  },
+  {
+   "card": "Best of the Rest",
+   "label": "Leipzig to win v Mainz",
+   "league": "ger.1",
+   "date": "20261205",
+   "home": "Leipzig",
+   "away": "Mainz",
+   "type": "win",
+   "team": "home"
+  },
+  {
+   "card": "Best of the Rest",
+   "label": "Athletic v Real Madrid 3+ goals",
+   "league": "esp.1",
+   "date": "20261206",
+   "home": "Athletic",
+   "away": "Real Madrid",
+   "type": "goals_over",
+   "n": 3
+  },
+  {
+   "card": "Best of the Rest",
+   "label": "Juventus to win v Udinese",
+   "league": "ita.1",
+   "date": "20261206",
+   "home": "Juventus",
+   "away": "Udinese",
+   "type": "win",
+   "team": "home"
+  }
+ ]
+}
