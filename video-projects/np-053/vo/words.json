@@ -1,0 +1,385 @@
+{
+ "words": [
+  {
+   "word": "Champions",
+   "start": 0.03,
+   "end": 0.69
+  },
+  {
+   "word": "League",
+   "start": 0.71,
+   "end": 1.03
+  },
+  {
+   "word": "card,",
+   "start": 1.05,
+   "end": 1.37
+  },
+  {
+   "word": "and",
+   "start": 1.57,
+   "end": 1.758
+  },
+  {
+   "word": "one",
+   "start": 1.778,
+   "end": 2.036
+  },
+  {
+   "word": "man",
+   "start": 2.056,
+   "end": 2.314
+  },
+  {
+   "word": "has",
+   "start": 2.334,
+   "end": 2.591
+  },
+  {
+   "word": "scored",
+   "start": 2.611,
+   "end": 3.008
+  },
+  {
+   "word": "in",
+   "start": 3.028,
+   "end": 3.216
+  },
+  {
+   "word": "every",
+   "start": 3.236,
+   "end": 3.563
+  },
+  {
+   "word": "game.",
+   "start": 3.583,
+   "end": 3.91
+  },
+  {
+   "word": "All",
+   "start": 4.16,
+   "end": 4.386
+  },
+  {
+   "word": "five",
+   "start": 4.406,
+   "end": 4.693
+  },
+  {
+   "word": "Paris",
+   "start": 4.713,
+   "end": 5.062
+  },
+  {
+   "word": "Champions",
+   "start": 5.082,
+   "end": 5.677
+  },
+  {
+   "word": "League",
+   "start": 5.697,
+   "end": 5.984
+  },
+  {
+   "word": "games",
+   "start": 6.004,
+   "end": 6.353
+  },
+  {
+   "word": "have",
+   "start": 6.373,
+   "end": 6.599
+  },
+  {
+   "word": "had",
+   "start": 6.619,
+   "end": 6.845
+  },
+  {
+   "word": "three",
+   "start": 6.865,
+   "end": 7.152
+  },
+  {
+   "word": "goals",
+   "start": 7.172,
+   "end": 7.521
+  },
+  {
+   "word": "or",
+   "start": 7.541,
+   "end": 7.644
+  },
+  {
+   "word": "more.",
+   "start": 7.664,
+   "end": 7.89
+  },
+  {
+   "word": "Aston",
+   "start": 8.09,
+   "end": 8.58
+  },
+  {
+   "word": "Villa",
+   "start": 8.6,
+   "end": 9.005
+  },
+  {
+   "word": "and",
+   "start": 9.025,
+   "end": 9.26
+  },
+  {
+   "word": "Paris,",
+   "start": 9.28,
+   "end": 9.77
+  },
+  {
+   "word": "three",
+   "start": 9.97,
+   "end": 10.306
+  },
+  {
+   "word": "plus",
+   "start": 10.326,
+   "end": 10.662
+  },
+  {
+   "word": "goals.",
+   "start": 10.682,
+   "end": 11.09
+  },
+  {
+   "word": "Slavia",
+   "start": 11.35,
+   "end": 11.888
+  },
+  {
+   "word": "Prague",
+   "start": 11.908,
+   "end": 12.306
+  },
+  {
+   "word": "have",
+   "start": 12.326,
+   "end": 12.585
+  },
+  {
+   "word": "not",
+   "start": 12.605,
+   "end": 12.864
+  },
+  {
+   "word": "won",
+   "start": 12.884,
+   "end": 13.142
+  },
+  {
+   "word": "in",
+   "start": 13.162,
+   "end": 13.351
+  },
+  {
+   "word": "five.",
+   "start": 13.371,
+   "end": 13.7
+  },
+  {
+   "word": "Bayern",
+   "start": 13.9,
+   "end": 14.309
+  },
+  {
+   "word": "to",
+   "start": 14.329,
+   "end": 14.524
+  },
+  {
+   "word": "win.",
+   "start": 14.544,
+   "end": 14.81
+  },
+  {
+   "word": "Kylian",
+   "start": 15.07,
+   "end": 15.52
+  },
+  {
+   "word": "Mbappe",
+   "start": 15.54,
+   "end": 16.124
+  },
+  {
+   "word": "has",
+   "start": 16.144,
+   "end": 16.392
+  },
+  {
+   "word": "scored",
+   "start": 16.412,
+   "end": 16.795
+  },
+  {
+   "word": "in",
+   "start": 16.815,
+   "end": 16.996
+  },
+  {
+   "word": "all",
+   "start": 17.016,
+   "end": 17.265
+  },
+  {
+   "word": "five",
+   "start": 17.285,
+   "end": 17.601
+  },
+  {
+   "word": "Champions",
+   "start": 17.621,
+   "end": 18.272
+  },
+  {
+   "word": "League",
+   "start": 18.292,
+   "end": 18.607
+  },
+  {
+   "word": "games.",
+   "start": 18.627,
+   "end": 19.01
+  },
+  {
+   "word": "Mbappe",
+   "start": 19.21,
+   "end": 19.894
+  },
+  {
+   "word": "to",
+   "start": 19.914,
+   "end": 20.129
+  },
+  {
+   "word": "score.",
+   "start": 20.149,
+   "end": 20.52
+  },
+  {
+   "word": "Liverpool",
+   "start": 20.78,
+   "end": 21.413
+  },
+  {
+   "word": "have",
+   "start": 21.433,
+   "end": 21.674
+  },
+  {
+   "word": "won",
+   "start": 21.694,
+   "end": 21.935
+  },
+  {
+   "word": "both",
+   "start": 21.955,
+   "end": 22.262
+  },
+  {
+   "word": "home",
+   "start": 22.282,
+   "end": 22.588
+  },
+  {
+   "word": "games,",
+   "start": 22.608,
+   "end": 22.98
+  },
+  {
+   "word": "and",
+   "start": 23.18,
+   "end": 23.361
+  },
+  {
+   "word": "Porto",
+   "start": 23.381,
+   "end": 23.831
+  },
+  {
+   "word": "have",
+   "start": 23.851,
+   "end": 24.099
+  },
+  {
+   "word": "lost",
+   "start": 24.119,
+   "end": 24.435
+  },
+  {
+   "word": "three",
+   "start": 24.455,
+   "end": 24.77
+  },
+  {
+   "word": "of",
+   "start": 24.79,
+   "end": 24.905
+  },
+  {
+   "word": "five.",
+   "start": 24.925,
+   "end": 25.24
+  },
+  {
+   "word": "Liverpool",
+   "start": 25.44,
+   "end": 26.138
+  },
+  {
+   "word": "to",
+   "start": 26.158,
+   "end": 26.353
+  },
+  {
+   "word": "win.",
+   "start": 26.373,
+   "end": 26.64
+  },
+  {
+   "word": "Which",
+   "start": 26.9,
+   "end": 27.18
+  },
+  {
+   "word": "leg",
+   "start": 27.2,
+   "end": 27.42
+  },
+  {
+   "word": "breaks",
+   "start": 27.44,
+   "end": 27.84
+  },
+  {
+   "word": "first?",
+   "start": 27.86,
+   "end": 28.2
+  },
+  {
+   "word": "Comment",
+   "start": 28.4,
+   "end": 28.92
+  },
+  {
+   "word": "your",
+   "start": 28.94,
+   "end": 29.151
+  },
+  {
+   "word": "pick.",
+   "start": 29.171,
+   "end": 29.46
+  }
+ ],
+ "duration": 29.68
+}
