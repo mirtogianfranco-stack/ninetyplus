@@ -1,0 +1,11 @@
+# UCL Matchday 6 menu (Tue 8 / Wed 9 Dec 2026), times ET. Source: ESPN uefa.champions MD1-5 (form_ucl.json, table_ucl.txt, scorers_ucl.txt).
+- Barcelona v Man City, Tue 3:00 PM: 3+ goals. Barca games 5/5 3+ (5-1, 1-4, 4-2, 3-0, 1-4); City games 4/5. No City result pick.
+- Aston Villa v PSG, Tue 3:00 PM: 3+ goals. PSG games 5/5 3+ (6-1, 2-4, 4-2, 0-6, 2-2); Villa 4/5.
+- Bayern v Slavia Prague, Tue 3:00 PM: Bayern to win. Slavia 0-1-4; Bayern home 5-0 and 2-2.
+- Arsenal v Real Madrid, Wed 3:00 PM: Mbappe to score (scored in 5 of 5, 6 goals). Real Madrid games 5/5 3+.
+- Liverpool v Porto, Wed 3:00 PM: Liverpool to win (home 2-0-0; Liverpool games 3+ in 5/5).
+- PSV v Atletico, Wed 3:00 PM: 2 goals or fewer (Atletico games 4/5, PSV 3/5).
+- Napoli v Club Brugge, Tue 3:00 PM: 3+ goals (Brugge games 5/5).
+- Slovan v Shakhtar, Wed 12:45 PM: Shakhtar to win (Slovan 0-0-5, 1-19).
+- Malen to score v Sporting (Tue 3:00 PM): scored in 4 of 5 UCL games.
+- Avoid: Man Utd v Leipzig, Dortmund v Inter, LASK v Fenerbahce, AEK v Galatasaray.
