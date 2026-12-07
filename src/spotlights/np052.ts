@@ -1,4 +1,5 @@
 import type { SpotlightSpec } from '../templates/SpotlightTemplate';
+// NOT POSTED: the owner forgot to post this video before kick-off (Milan won 1-0). It does not count; POTW stays 5-1 and the next pick is #7.
 import words from '../../video-projects/np-052/vo/words.json';
 
 // NP-052 Pick of the Weekend #7: AC Milan v Parma, MILAN TO WIN. Sun 6 Dec 2026, 2:45 PM ET (19:45Z). Owner's pick.
