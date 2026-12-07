@@ -1,0 +1,6 @@
+{"picks": [
+ {"card": "Champions League card", "label": "Villa v PSG 3+ goals", "league": "uefa.champions", "date": "20261208", "home": "Aston Villa", "away": "Paris", "type": "goals_over", "n": 3},
+ {"card": "Champions League card", "label": "Bayern to win v Slavia Prague", "league": "uefa.champions", "date": "20261208", "home": "Bayern", "away": "Slavia", "type": "win", "team": "home"},
+ {"card": "Champions League card", "label": "Mbappe to score at Arsenal", "league": "uefa.champions", "date": "20261209", "home": "Arsenal", "away": "Real Madrid", "type": "scorer", "player": "Mbapp"},
+ {"card": "Champions League card", "label": "Liverpool to win v Porto", "league": "uefa.champions", "date": "20261209", "home": "Liverpool", "away": "Porto", "type": "win", "team": "home"}
+]}
