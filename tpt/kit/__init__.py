@@ -18,7 +18,7 @@ from reportlab.pdfgen import canvas
 from reportlab.platypus import Paragraph
 
 STORE = "North Star Resources"  # <- your TPT store name; used on covers, footers, terms
-STORE_URL = ""  # <- paste your TPT store link here to make it clickable on the follow page
+STORE_URL = "https://www.teacherspayteachers.com/store/north-star-resources"  # <- paste your TPT store link here to make it clickable on the follow page
 YEAR = 2026
 
 KIT = os.path.dirname(os.path.abspath(__file__))
