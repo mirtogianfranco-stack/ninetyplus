@@ -1,0 +1,39 @@
+eng.1 Sat 10:00 AM | Fulham v Brentford
+eng.1 Sat 10:00 AM | Ipswich Town v Newcastle United
+eng.1 Sat 10:00 AM | Liverpool v Leeds United
+eng.1 Sat 12:30 PM | Manchester City v Chelsea
+eng.1 Sun 9:00 AM | Arsenal v AFC Bournemouth
+eng.1 Sun 9:00 AM | Brighton & Hove Albion v Everton
+eng.1 Sun 9:00 AM | Sunderland v Nottingham Forest
+eng.1 Sun 11:30 AM | Coventry City v Aston Villa
+eng.1 Sun 2:00 PM | Crystal Palace v Manchester United
+eng.1 Mon 3:00 PM | Hull City v Tottenham Hotspur
+esp.1 Fri 3:00 PM | Elche v Sevilla
+esp.1 Sat 8:00 AM | Levante v Alavés
+esp.1 Sat 10:15 AM | Villarreal v Rayo Vallecano
+esp.1 Sat 12:30 PM | Málaga v Barcelona
+esp.1 Sat 3:00 PM | Real Betis v Racing Santander
+esp.1 Sun 8:00 AM | Atlético Madrid v Valencia
+esp.1 Sun 10:15 AM | Deportivo v Athletic Club
+esp.1 Sun 12:30 PM | Real Sociedad v Getafe
+esp.1 Sun 3:00 PM | Real Madrid v Osasuna
+esp.1 Mon 3:00 PM | Espanyol v Celta Vigo
+ger.1 Fri 2:30 PM | Hamburg SV v Schalke 04
+ger.1 Sat 9:30 AM | Borussia Dortmund v FC Augsburg
+ger.1 Sat 9:30 AM | FC Cologne v RB Leipzig
+ger.1 Sat 9:30 AM | SC Paderborn 07 v SV Elversberg
+ger.1 Sat 9:30 AM | VfB Stuttgart v 1. FC Union Berlin
+ger.1 Sat 12:30 PM | Borussia Mönchengladbach v Eintracht Frankfurt
+ger.1 Sun 9:30 AM | Mainz v SC Freiburg
+ger.1 Sun 11:30 AM | TSG Hoffenheim v Bayern Munich
+ger.1 Sun 1:30 PM | Werder Bremen v Bayer Leverkusen
+ita.1 Fri 2:45 PM | Udinese v Frosinone
+ita.1 Sat 9:00 AM | Cagliari v Venezia
+ita.1 Sat 12:00 PM | Lecce v Sassuolo
+ita.1 Sat 2:45 PM | Como v Bologna
+ita.1 Sun 6:30 AM | Lazio v AS Roma
+ita.1 Sun 9:00 AM | Internazionale v Torino
+ita.1 Sun 12:00 PM | Parma v Fiorentina
+ita.1 Sun 2:45 PM | Napoli v AC Milan
+ita.1 Mon 12:30 PM | Atalanta v Genoa
+ita.1 Mon 2:45 PM | Juventus v Monza
