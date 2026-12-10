@@ -35,6 +35,7 @@ export type CardSpec = {
   outroChip?: { word: number; text: string; highlight?: string; crest?: string; until?: number };
   commentWord: number;                            // COMMENT YOUR PICK banner
   commentText?: string;
+  badge?: string;                                // replaces 'PICK' in the 'PICK 1 OF 4' tag (e.g. 'STORY' for a news Short)
   tints?: string[];                               // hook, each pick, outro
   emph?: string[];                                // caption words (upper case, with punctuation) shown big
   musicVolume?: number;
@@ -88,7 +89,7 @@ export const CardTemplate: React.FC<{ spec: CardSpec }> = ({ spec }) => {
         <Img src={crest(p.h)} style={{ width: 58, height: 58, objectFit: 'contain', filter: OUTLINE }} />
         <Img src={crest(p.a)} style={{ width: 58, height: 58, objectFit: 'contain', filter: OUTLINE }} />
         <div style={{ fontFamily: D(), fontSize: 42, color: '#fff', flex: 1, whiteSpace: 'nowrap' }}>{p.row ?? p.pill}</div>
-        <div style={{ fontFamily: HV(), fontSize: 17, color: 'rgba(255,255,255,0.65)', letterSpacing: 1, whiteSpace: 'nowrap' }}>{p.time} ET</div>
+        <div style={{ fontFamily: HV(), fontSize: 17, color: 'rgba(255,255,255,0.65)', letterSpacing: 1, whiteSpace: 'nowrap' }}>{p.time ? p.time + ' ET' : ''}</div>
       </div>
     );
   };
@@ -189,11 +190,11 @@ export const CardTemplate: React.FC<{ spec: CardSpec }> = ({ spec }) => {
           </>
         )}
         <div style={{ position: 'absolute', top: 280, left: 90, right: 90, display: 'flex', alignItems: 'center', gap: 14, opacity: s }}>
-          <div style={{ background: RED, color: '#fff', fontFamily: HV(), fontSize: 26, letterSpacing: 3, padding: '8px 16px', borderRadius: 8 }}>PICK {i + 1} OF {n}</div>
+          <div style={{ background: RED, color: '#fff', fontFamily: HV(), fontSize: 26, letterSpacing: 3, padding: '8px 16px', borderRadius: 8 }}>{spec.badge ?? 'PICK'} {i + 1} OF {n}</div>
           <Img src={crest(p.h)} style={{ width: 60, height: 60, objectFit: 'contain', filter: OUTLINE }} />
           <div style={{ fontFamily: D(), fontSize: 30, color: 'rgba(255,255,255,0.6)' }}>V</div>
           <Img src={crest(p.a)} style={{ width: 60, height: 60, objectFit: 'contain', filter: OUTLINE }} />
-          <div style={{ fontFamily: HV(), fontSize: 20, color: 'rgba(255,255,255,0.7)', letterSpacing: 2 }}>{p.time} ET</div>
+          <div style={{ fontFamily: HV(), fontSize: 20, color: 'rgba(255,255,255,0.7)', letterSpacing: 2 }}>{p.time ? p.time + ' ET' : ''}</div>
         </div>
         <div style={{ position: 'absolute', top: 360, left: 86, width: 680, fontFamily: D(), fontSize: 96, lineHeight: 0.95, color: '#fff', textShadow: '0 8px 30px rgba(0,0,0,0.8)', transform: 'skewX(-6deg) translateY(' + interpolate(s, [0, 1], [40, 0]) + 'px)', opacity: s }}>
           {p.claim[0]}<br /><span style={{ color: hl }}>{p.claim[1]}</span>{p.claim[2] ? <><br />{p.claim[2]}</> : null}

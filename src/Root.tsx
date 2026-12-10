@@ -52,6 +52,8 @@ import { NP051Card } from './cards/NP051';
 import { spec as np051 } from './cards/np051';
 import { NP053Card } from './cards/NP053';
 import { spec as np053 } from './cards/np053';
+import { NP054Card } from './cards/NP054';
+import { spec as np054 } from './cards/np054';
 import { NP038Card } from './cards/NP038';
 import { spec as np038 } from './cards/np038';
 import { spec as np031 } from './cards/np031';
@@ -244,6 +246,7 @@ export const RemotionRoot: React.FC = () => (
     <Still id='NP051XT' component={() => <XCard spec={np051} tall />} width={1080} height={1350} />
     <Composition id='NP053' component={NP053Card} durationInFrames={cardFrames(np053)} fps={30} width={1080} height={1920} />
     <Still id='NP053XT' component={() => <XCard spec={np053} tall />} width={1080} height={1350} />
+    <Composition id='NP054' component={NP054Card} durationInFrames={cardFrames(np054)} fps={30} width={1080} height={1920} />
     <Composition id='NP038' component={NP038Card} durationInFrames={cardFrames(np038)} fps={30} width={1080} height={1920} />
     <Still id='NP038XT' component={() => <XCard spec={np038} tall />} width={1080} height={1350} />
     <Composition id='NP017' component={NP017Card} durationInFrames={cardFrames(np017)} fps={30} width={1080} height={1920} />

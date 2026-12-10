@@ -1,0 +1,565 @@
+{
+ "words": [
+  {
+   "word": "The",
+   "start": 0.03,
+   "end": 0.134
+  },
+  {
+   "word": "Euro",
+   "start": 0.154,
+   "end": 0.567
+  },
+  {
+   "word": "2028",
+   "start": 0.587,
+   "end": 1.682
+  },
+  {
+   "word": "qualifying",
+   "start": 1.702,
+   "end": 2.425
+  },
+  {
+   "word": "groups",
+   "start": 2.445,
+   "end": 2.858
+  },
+  {
+   "word": "are",
+   "start": 2.878,
+   "end": 2.982
+  },
+  {
+   "word": "out.",
+   "start": 3.002,
+   "end": 3.23
+  },
+  {
+   "word": "Four",
+   "start": 3.43,
+   "end": 3.674
+  },
+  {
+   "word": "storylines.",
+   "start": 3.694,
+   "end": 4.53
+  },
+  {
+   "word": "England",
+   "start": 4.79,
+   "end": 5.267
+  },
+  {
+   "word": "do",
+   "start": 5.287,
+   "end": 5.515
+  },
+  {
+   "word": "not",
+   "start": 5.535,
+   "end": 5.764
+  },
+  {
+   "word": "know",
+   "start": 5.784,
+   "end": 6.012
+  },
+  {
+   "word": "their",
+   "start": 6.032,
+   "end": 6.199
+  },
+  {
+   "word": "group",
+   "start": 6.219,
+   "end": 6.572
+  },
+  {
+   "word": "yet.",
+   "start": 6.592,
+   "end": 6.82
+  },
+  {
+   "word": "Beat",
+   "start": 7.02,
+   "end": 7.379
+  },
+  {
+   "word": "Norway",
+   "start": 7.399,
+   "end": 7.909
+  },
+  {
+   "word": "in",
+   "start": 7.929,
+   "end": 8.136
+  },
+  {
+   "word": "March,",
+   "start": 8.156,
+   "end": 8.59
+  },
+  {
+   "word": "and",
+   "start": 8.79,
+   "end": 8.998
+  },
+  {
+   "word": "it",
+   "start": 9.018,
+   "end": 9.15
+  },
+  {
+   "word": "is",
+   "start": 9.17,
+   "end": 9.302
+  },
+  {
+   "word": "Sweden,",
+   "start": 9.322,
+   "end": 9.91
+  },
+  {
+   "word": "Romania",
+   "start": 10.11,
+   "end": 10.855
+  },
+  {
+   "word": "and",
+   "start": 10.875,
+   "end": 11.085
+  },
+  {
+   "word": "Belarus.",
+   "start": 11.105,
+   "end": 11.85
+  },
+  {
+   "word": "Lose,",
+   "start": 12.05,
+   "end": 12.59
+  },
+  {
+   "word": "and",
+   "start": 12.79,
+   "end": 13.006
+  },
+  {
+   "word": "it",
+   "start": 13.026,
+   "end": 13.163
+  },
+  {
+   "word": "is",
+   "start": 13.183,
+   "end": 13.32
+  },
+  {
+   "word": "Serbia,",
+   "start": 13.34,
+   "end": 13.87
+  },
+  {
+   "word": "Israel",
+   "start": 14.07,
+   "end": 14.603
+  },
+  {
+   "word": "and",
+   "start": 14.623,
+   "end": 14.839
+  },
+  {
+   "word": "Estonia.",
+   "start": 14.859,
+   "end": 15.55
+  },
+  {
+   "word": "Spain",
+   "start": 15.81,
+   "end": 16.161
+  },
+  {
+   "word": "and",
+   "start": 16.181,
+   "end": 16.347
+  },
+  {
+   "word": "France",
+   "start": 16.367,
+   "end": 16.718
+  },
+  {
+   "word": "play",
+   "start": 16.738,
+   "end": 17.027
+  },
+  {
+   "word": "each",
+   "start": 17.047,
+   "end": 17.336
+  },
+  {
+   "word": "other",
+   "start": 17.356,
+   "end": 17.583
+  },
+  {
+   "word": "in",
+   "start": 17.603,
+   "end": 17.769
+  },
+  {
+   "word": "March,",
+   "start": 17.789,
+   "end": 18.14
+  },
+  {
+   "word": "and",
+   "start": 18.34,
+   "end": 18.52
+  },
+  {
+   "word": "that",
+   "start": 18.54,
+   "end": 18.786
+  },
+  {
+   "word": "one",
+   "start": 18.806,
+   "end": 19.052
+  },
+  {
+   "word": "game",
+   "start": 19.072,
+   "end": 19.385
+  },
+  {
+   "word": "decides",
+   "start": 19.405,
+   "end": 19.918
+  },
+  {
+   "word": "two",
+   "start": 19.938,
+   "end": 20.184
+  },
+  {
+   "word": "groups.",
+   "start": 20.204,
+   "end": 20.65
+  },
+  {
+   "word": "The",
+   "start": 20.85,
+   "end": 20.981
+  },
+  {
+   "word": "loser",
+   "start": 21.001,
+   "end": 21.435
+  },
+  {
+   "word": "lands",
+   "start": 21.455,
+   "end": 21.888
+  },
+  {
+   "word": "with",
+   "start": 21.908,
+   "end": 22.115
+  },
+  {
+   "word": "Ireland.",
+   "start": 22.135,
+   "end": 22.72
+  },
+  {
+   "word": "Italy",
+   "start": 22.98,
+   "end": 23.326
+  },
+  {
+   "word": "got",
+   "start": 23.346,
+   "end": 23.57
+  },
+  {
+   "word": "a",
+   "start": 23.59,
+   "end": 23.753
+  },
+  {
+   "word": "five",
+   "start": 23.773,
+   "end": 24.058
+  },
+  {
+   "word": "team",
+   "start": 24.078,
+   "end": 24.364
+  },
+  {
+   "word": "group",
+   "start": 24.384,
+   "end": 24.73
+  },
+  {
+   "word": "with",
+   "start": 24.75,
+   "end": 24.913
+  },
+  {
+   "word": "Bosnia,",
+   "start": 24.933,
+   "end": 25.34
+  },
+  {
+   "word": "who",
+   "start": 25.54,
+   "end": 25.756
+  },
+  {
+   "word": "won",
+   "start": 25.776,
+   "end": 25.991
+  },
+  {
+   "word": "a",
+   "start": 26.011,
+   "end": 26.168
+  },
+  {
+   "word": "World",
+   "start": 26.188,
+   "end": 26.522
+  },
+  {
+   "word": "Cup",
+   "start": 26.542,
+   "end": 26.757
+  },
+  {
+   "word": "playoff",
+   "start": 26.777,
+   "end": 27.17
+  },
+  {
+   "word": "in",
+   "start": 27.19,
+   "end": 27.346
+  },
+  {
+   "word": "March,",
+   "start": 27.366,
+   "end": 27.7
+  },
+  {
+   "word": "plus",
+   "start": 27.9,
+   "end": 28.237
+  },
+  {
+   "word": "Albania,",
+   "start": 28.257,
+   "end": 28.88
+  },
+  {
+   "word": "Finland",
+   "start": 29.08,
+   "end": 29.682
+  },
+  {
+   "word": "and",
+   "start": 29.702,
+   "end": 29.916
+  },
+  {
+   "word": "Andorra.",
+   "start": 29.936,
+   "end": 30.46
+  },
+  {
+   "word": "And",
+   "start": 30.72,
+   "end": 30.918
+  },
+  {
+   "word": "the",
+   "start": 30.938,
+   "end": 31.063
+  },
+  {
+   "word": "hosts,",
+   "start": 31.083,
+   "end": 31.57
+  },
+  {
+   "word": "England,",
+   "start": 31.77,
+   "end": 32.36
+  },
+  {
+   "word": "Ireland,",
+   "start": 32.56,
+   "end": 33.14
+  },
+  {
+   "word": "Scotland",
+   "start": 33.34,
+   "end": 33.93
+  },
+  {
+   "word": "and",
+   "start": 33.95,
+   "end": 34.133
+  },
+  {
+   "word": "Wales,",
+   "start": 34.153,
+   "end": 34.54
+  },
+  {
+   "word": "have",
+   "start": 34.74,
+   "end": 34.967
+  },
+  {
+   "word": "a",
+   "start": 34.987,
+   "end": 35.152
+  },
+  {
+   "word": "safety",
+   "start": 35.172,
+   "end": 35.583
+  },
+  {
+   "word": "net.",
+   "start": 35.603,
+   "end": 35.83
+  },
+  {
+   "word": "Two",
+   "start": 36.03,
+   "end": 36.256
+  },
+  {
+   "word": "places",
+   "start": 36.276,
+   "end": 36.748
+  },
+  {
+   "word": "are",
+   "start": 36.768,
+   "end": 36.871
+  },
+  {
+   "word": "kept",
+   "start": 36.891,
+   "end": 37.178
+  },
+  {
+   "word": "for",
+   "start": 37.198,
+   "end": 37.362
+  },
+  {
+   "word": "hosts",
+   "start": 37.382,
+   "end": 37.793
+  },
+  {
+   "word": "that",
+   "start": 37.813,
+   "end": 38.039
+  },
+  {
+   "word": "do",
+   "start": 38.059,
+   "end": 38.285
+  },
+  {
+   "word": "not",
+   "start": 38.305,
+   "end": 38.53
+  },
+  {
+   "word": "qualify",
+   "start": 38.55,
+   "end": 39.145
+  },
+  {
+   "word": "directly.",
+   "start": 39.165,
+   "end": 39.76
+  },
+  {
+   "word": "Qualifying",
+   "start": 40.02,
+   "end": 40.767
+  },
+  {
+   "word": "starts",
+   "start": 40.787,
+   "end": 41.215
+  },
+  {
+   "word": "in",
+   "start": 41.235,
+   "end": 41.406
+  },
+  {
+   "word": "March.",
+   "start": 41.426,
+   "end": 41.79
+  },
+  {
+   "word": "Which",
+   "start": 41.99,
+   "end": 42.327
+  },
+  {
+   "word": "group",
+   "start": 42.347,
+   "end": 42.756
+  },
+  {
+   "word": "is",
+   "start": 42.776,
+   "end": 42.899
+  },
+  {
+   "word": "the",
+   "start": 42.919,
+   "end": 43.042
+  },
+  {
+   "word": "group",
+   "start": 43.062,
+   "end": 43.471
+  },
+  {
+   "word": "of",
+   "start": 43.491,
+   "end": 43.614
+  },
+  {
+   "word": "death?",
+   "start": 43.634,
+   "end": 43.9
+  },
+  {
+   "word": "Comment",
+   "start": 44.1,
+   "end": 44.597
+  },
+  {
+   "word": "below.",
+   "start": 44.617,
+   "end": 45.04
+  }
+ ],
+ "duration": 45.26
+}
