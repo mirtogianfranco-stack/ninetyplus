@@ -309,8 +309,9 @@ class Book:
             self.para(body, M + 18, y - 42, W - 2 * M - 36, style(12.5, 17))
             y -= 132
         if STORE_URL:
-            c.setFillColor(t.primary); c.setFont("BodyB", 13); c.drawCentredString(W / 2, y - 14, STORE_URL)
-            c.linkURL(STORE_URL, (M, y - 22, W - M, y), relative=0)
+            uy = max(y - 14, 42)
+            c.setFillColor(t.primary); c.setFont("BodyB", 13); c.drawCentredString(W / 2, uy, STORE_URL)
+            c.linkURL(STORE_URL, (M, uy - 8, W - M, uy + 14), relative=0)
 
     def promo_page(self, product_pdf, name, blurb):
         """Freebie upsell page: the paid product's cover plus a pitch."""
