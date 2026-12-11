@@ -1,5 +1,64 @@
-{"picks": [
- {"card": "Premier League card", "label": "Arsenal v Bournemouth 3+ goals", "league": "eng.1", "date": "20261213", "home": "Arsenal", "away": "Bournemouth", "type": "goals_over", "n": 3},
- {"card": "Premier League card", "label": "Brighton win or draw v Everton", "league": "eng.1", "date": "20261213", "home": "Brighton", "away": "Everton", "type": "win_or_draw", "team": "home"},
- {"card": "Premier League card", "label": "Palace v Man Utd 3+ goals", "league": "eng.1", "date": "20261213", "home": "Crystal Palace", "away": "Manchester United", "type": "goals_over", "n": 3}
-]}
+{
+ "picks": [
+  {
+   "card": "Premier League card",
+   "label": "Arsenal v Bournemouth 3+ goals",
+   "league": "eng.1",
+   "date": "20261213",
+   "home": "Arsenal",
+   "away": "Bournemouth",
+   "type": "goals_over",
+   "n": 3
+  },
+  {
+   "card": "Premier League card",
+   "label": "Brighton win or draw v Everton",
+   "league": "eng.1",
+   "date": "20261213",
+   "home": "Brighton",
+   "away": "Everton",
+   "type": "win_or_draw",
+   "team": "home"
+  },
+  {
+   "card": "Premier League card",
+   "label": "Palace v Man Utd 3+ goals",
+   "league": "eng.1",
+   "date": "20261213",
+   "home": "Crystal Palace",
+   "away": "Manchester United",
+   "type": "goals_over",
+   "n": 3
+  },
+  {
+   "card": "Best of the Rest",
+   "label": "Whitecaps to win v St. Louis",
+   "league": "usa.1",
+   "date": "20261212",
+   "home": "Vancouver",
+   "away": "St. Louis",
+   "type": "win",
+   "team": "home"
+  },
+  {
+   "card": "Best of the Rest",
+   "label": "Lazio v Roma 3+ goals",
+   "league": "ita.1",
+   "date": "20261213",
+   "home": "Lazio",
+   "away": "Roma",
+   "type": "goals_over",
+   "n": 3
+  },
+  {
+   "card": "Best of the Rest",
+   "label": "Real Sociedad to win v Getafe",
+   "league": "esp.1",
+   "date": "20261213",
+   "home": "Real Sociedad",
+   "away": "Getafe",
+   "type": "win",
+   "team": "home"
+  }
+ ]
+}
