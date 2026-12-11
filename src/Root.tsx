@@ -56,6 +56,8 @@ import { NP054Card } from './cards/NP054';
 import { spec as np054 } from './cards/np054';
 import { NP055Card } from './cards/NP055';
 import { spec as np055 } from './cards/np055';
+import { NP056Card } from './cards/NP056';
+import { spec as np056 } from './cards/np056';
 import { NP038Card } from './cards/NP038';
 import { spec as np038 } from './cards/np038';
 import { spec as np031 } from './cards/np031';
@@ -80,6 +82,8 @@ import { NP045Spot } from './spotlights/NP045';
 import { spec as np045 } from './spotlights/np045';
 import { NP052Spot } from './spotlights/NP052';
 import { spec as np052 } from './spotlights/np052';
+import { NP057Spot } from './spotlights/NP057';
+import { spec as np057 } from './spotlights/np057';
 import { spec as np033 } from './spotlights/np033';
 import { spec as np028 } from './spotlights/np028';
 import { spec as np019 } from './spotlights/np019';
@@ -171,6 +175,8 @@ export const RemotionRoot: React.FC = () => (
     <Still id='NP045XT' component={() => <XSpotlight spec={np045} tall />} width={1080} height={1350} />
     <Composition id='NP052' component={NP052Spot} durationInFrames={spotlightFrames(np052)} fps={30} width={1080} height={1920} />
     <Still id='NP052XT' component={() => <XSpotlight spec={np052} tall />} width={1080} height={1350} />
+    <Composition id='NP057' component={NP057Spot} durationInFrames={spotlightFrames(np057)} fps={30} width={1080} height={1920} />
+    <Still id='NP057XT' component={() => <XSpotlight spec={np057} tall />} width={1080} height={1350} />
     <Composition id='NP021' component={NP021Res} durationInFrames={resultsFrames(np021)} fps={30} width={1080} height={1920} />
     <Composition id='NP022' component={NP022Res} durationInFrames={resultsFrames(np022)} fps={30} width={1080} height={1920} />
     <Still id='NP022X0' component={() => <XResults spec={np022} card={0} tall />} width={1080} height={1350} />
@@ -251,6 +257,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id='NP054' component={NP054Card} durationInFrames={cardFrames(np054)} fps={30} width={1080} height={1920} />
     <Composition id='NP055' component={NP055Card} durationInFrames={cardFrames(np055)} fps={30} width={1080} height={1920} />
     <Still id='NP055XT' component={() => <XCard spec={np055} tall />} width={1080} height={1350} />
+    <Composition id='NP056' component={NP056Card} durationInFrames={cardFrames(np056)} fps={30} width={1080} height={1920} />
+    <Still id='NP056XT' component={() => <XCard spec={np056} tall />} width={1080} height={1350} />
     <Composition id='NP038' component={NP038Card} durationInFrames={cardFrames(np038)} fps={30} width={1080} height={1920} />
     <Still id='NP038XT' component={() => <XCard spec={np038} tall />} width={1080} height={1350} />
     <Composition id='NP017' component={NP017Card} durationInFrames={cardFrames(np017)} fps={30} width={1080} height={1920} />

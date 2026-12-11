@@ -1,0 +1,305 @@
+{
+ "words": [
+  {
+   "word": "Pick",
+   "start": 0.03,
+   "end": 0.318
+  },
+  {
+   "word": "of",
+   "start": 0.338,
+   "end": 0.471
+  },
+  {
+   "word": "the",
+   "start": 0.491,
+   "end": 0.625
+  },
+  {
+   "word": "weekend,",
+   "start": 0.645,
+   "end": 1.24
+  },
+  {
+   "word": "number",
+   "start": 1.44,
+   "end": 1.86
+  },
+  {
+   "word": "seven,",
+   "start": 1.88,
+   "end": 2.3
+  },
+  {
+   "word": "and",
+   "start": 2.49,
+   "end": 2.66
+  },
+  {
+   "word": "this",
+   "start": 2.68,
+   "end": 2.913
+  },
+  {
+   "word": "one",
+   "start": 2.933,
+   "end": 3.166
+  },
+  {
+   "word": "has",
+   "start": 3.186,
+   "end": 3.419
+  },
+  {
+   "word": "a",
+   "start": 3.439,
+   "end": 3.609
+  },
+  {
+   "word": "perfect",
+   "start": 3.629,
+   "end": 4.115
+  },
+  {
+   "word": "record",
+   "start": 4.135,
+   "end": 4.557
+  },
+  {
+   "word": "behind",
+   "start": 4.577,
+   "end": 5.063
+  },
+  {
+   "word": "it.",
+   "start": 5.083,
+   "end": 5.19
+  },
+  {
+   "word": "Inter",
+   "start": 5.44,
+   "end": 5.787
+  },
+  {
+   "word": "have",
+   "start": 5.807,
+   "end": 6.031
+  },
+  {
+   "word": "won",
+   "start": 6.051,
+   "end": 6.275
+  },
+  {
+   "word": "all",
+   "start": 6.295,
+   "end": 6.52
+  },
+  {
+   "word": "seven",
+   "start": 6.54,
+   "end": 6.886
+  },
+  {
+   "word": "home",
+   "start": 6.906,
+   "end": 7.192
+  },
+  {
+   "word": "games",
+   "start": 7.212,
+   "end": 7.558
+  },
+  {
+   "word": "this",
+   "start": 7.578,
+   "end": 7.802
+  },
+  {
+   "word": "season,",
+   "start": 7.822,
+   "end": 8.23
+  },
+  {
+   "word": "and",
+   "start": 8.43,
+   "end": 8.623
+  },
+  {
+   "word": "scored",
+   "start": 8.643,
+   "end": 9.049
+  },
+  {
+   "word": "twenty",
+   "start": 9.069,
+   "end": 9.545
+  },
+  {
+   "word": "three.",
+   "start": 9.565,
+   "end": 9.9
+  },
+  {
+   "word": "Torino",
+   "start": 10.16,
+   "end": 10.785
+  },
+  {
+   "word": "have",
+   "start": 10.805,
+   "end": 11.044
+  },
+  {
+   "word": "won",
+   "start": 11.064,
+   "end": 11.302
+  },
+  {
+   "word": "two",
+   "start": 11.322,
+   "end": 11.56
+  },
+  {
+   "word": "of",
+   "start": 11.58,
+   "end": 11.689
+  },
+  {
+   "word": "their",
+   "start": 11.709,
+   "end": 11.883
+  },
+  {
+   "word": "seven",
+   "start": 11.903,
+   "end": 12.27
+  },
+  {
+   "word": "away",
+   "start": 12.29,
+   "end": 12.593
+  },
+  {
+   "word": "games,",
+   "start": 12.613,
+   "end": 12.98
+  },
+  {
+   "word": "and",
+   "start": 13.18,
+   "end": 13.368
+  },
+  {
+   "word": "they",
+   "start": 13.388,
+   "end": 13.575
+  },
+  {
+   "word": "have",
+   "start": 13.595,
+   "end": 13.852
+  },
+  {
+   "word": "not",
+   "start": 13.872,
+   "end": 14.129
+  },
+  {
+   "word": "won",
+   "start": 14.149,
+   "end": 14.406
+  },
+  {
+   "word": "in",
+   "start": 14.426,
+   "end": 14.614
+  },
+  {
+   "word": "five.",
+   "start": 14.634,
+   "end": 14.96
+  },
+  {
+   "word": "Inter",
+   "start": 15.22,
+   "end": 15.666
+  },
+  {
+   "word": "to",
+   "start": 15.686,
+   "end": 15.899
+  },
+  {
+   "word": "win.",
+   "start": 15.919,
+   "end": 16.21
+  },
+  {
+   "word": "Pick",
+   "start": 16.47,
+   "end": 16.753
+  },
+  {
+   "word": "of",
+   "start": 16.773,
+   "end": 16.904
+  },
+  {
+   "word": "the",
+   "start": 16.924,
+   "end": 17.055
+  },
+  {
+   "word": "weekend",
+   "start": 17.075,
+   "end": 17.661
+  },
+  {
+   "word": "is",
+   "start": 17.681,
+   "end": 17.812
+  },
+  {
+   "word": "five",
+   "start": 17.832,
+   "end": 18.19
+  },
+  {
+   "word": "and",
+   "start": 18.21,
+   "end": 18.417
+  },
+  {
+   "word": "one.",
+   "start": 18.437,
+   "end": 18.72
+  },
+  {
+   "word": "Riding",
+   "start": 18.92,
+   "end": 19.428
+  },
+  {
+   "word": "with",
+   "start": 19.448,
+   "end": 19.654
+  },
+  {
+   "word": "us?",
+   "start": 19.674,
+   "end": 19.88
+  },
+  {
+   "word": "Comment",
+   "start": 20.08,
+   "end": 20.577
+  },
+  {
+   "word": "below.",
+   "start": 20.597,
+   "end": 21.02
+  }
+ ],
+ "duration": 21.24
+}
