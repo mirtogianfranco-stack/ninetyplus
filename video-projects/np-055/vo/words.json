@@ -1,0 +1,405 @@
+{
+ "words": [
+  {
+   "word": "Premier",
+   "start": 0.03,
+   "end": 0.508
+  },
+  {
+   "word": "League",
+   "start": 0.528,
+   "end": 0.864
+  },
+  {
+   "word": "card,",
+   "start": 0.884,
+   "end": 1.22
+  },
+  {
+   "word": "and",
+   "start": 1.42,
+   "end": 1.615
+  },
+  {
+   "word": "the",
+   "start": 1.635,
+   "end": 1.758
+  },
+  {
+   "word": "worst",
+   "start": 1.778,
+   "end": 2.188
+  },
+  {
+   "word": "defence",
+   "start": 2.208,
+   "end": 2.689
+  },
+  {
+   "word": "in",
+   "start": 2.709,
+   "end": 2.904
+  },
+  {
+   "word": "the",
+   "start": 2.924,
+   "end": 3.047
+  },
+  {
+   "word": "league",
+   "start": 3.067,
+   "end": 3.405
+  },
+  {
+   "word": "is",
+   "start": 3.425,
+   "end": 3.549
+  },
+  {
+   "word": "at",
+   "start": 3.569,
+   "end": 3.692
+  },
+  {
+   "word": "home.",
+   "start": 3.712,
+   "end": 4.05
+  },
+  {
+   "word": "Every",
+   "start": 4.31,
+   "end": 4.614
+  },
+  {
+   "word": "Bournemouth",
+   "start": 4.634,
+   "end": 5.198
+  },
+  {
+   "word": "away",
+   "start": 5.218,
+   "end": 5.522
+  },
+  {
+   "word": "game",
+   "start": 5.542,
+   "end": 5.846
+  },
+  {
+   "word": "this",
+   "start": 5.866,
+   "end": 6.105
+  },
+  {
+   "word": "season",
+   "start": 6.125,
+   "end": 6.559
+  },
+  {
+   "word": "has",
+   "start": 6.579,
+   "end": 6.819
+  },
+  {
+   "word": "had",
+   "start": 6.839,
+   "end": 7.078
+  },
+  {
+   "word": "three",
+   "start": 7.098,
+   "end": 7.402
+  },
+  {
+   "word": "goals",
+   "start": 7.422,
+   "end": 7.791
+  },
+  {
+   "word": "or",
+   "start": 7.811,
+   "end": 7.921
+  },
+  {
+   "word": "more.",
+   "start": 7.941,
+   "end": 8.18
+  },
+  {
+   "word": "Arsenal",
+   "start": 8.38,
+   "end": 8.952
+  },
+  {
+   "word": "and",
+   "start": 8.972,
+   "end": 9.174
+  },
+  {
+   "word": "Bournemouth,",
+   "start": 9.194,
+   "end": 9.84
+  },
+  {
+   "word": "three",
+   "start": 10.04,
+   "end": 10.376
+  },
+  {
+   "word": "plus",
+   "start": 10.396,
+   "end": 10.732
+  },
+  {
+   "word": "goals.",
+   "start": 10.752,
+   "end": 11.16
+  },
+  {
+   "word": "Crystal",
+   "start": 11.42,
+   "end": 11.933
+  },
+  {
+   "word": "Palace",
+   "start": 11.953,
+   "end": 12.333
+  },
+  {
+   "word": "have",
+   "start": 12.353,
+   "end": 12.6
+  },
+  {
+   "word": "conceded",
+   "start": 12.62,
+   "end": 13.267
+  },
+  {
+   "word": "thirty",
+   "start": 13.287,
+   "end": 13.667
+  },
+  {
+   "word": "five,",
+   "start": 13.687,
+   "end": 14.0
+  },
+  {
+   "word": "the",
+   "start": 14.2,
+   "end": 14.324
+  },
+  {
+   "word": "most",
+   "start": 14.344,
+   "end": 14.758
+  },
+  {
+   "word": "in",
+   "start": 14.778,
+   "end": 14.974
+  },
+  {
+   "word": "the",
+   "start": 14.994,
+   "end": 15.119
+  },
+  {
+   "word": "league,",
+   "start": 15.139,
+   "end": 15.48
+  },
+  {
+   "word": "and",
+   "start": 15.68,
+   "end": 15.852
+  },
+  {
+   "word": "five",
+   "start": 15.872,
+   "end": 16.172
+  },
+  {
+   "word": "of",
+   "start": 16.192,
+   "end": 16.3
+  },
+  {
+   "word": "their",
+   "start": 16.32,
+   "end": 16.492
+  },
+  {
+   "word": "six",
+   "start": 16.512,
+   "end": 16.812
+  },
+  {
+   "word": "home",
+   "start": 16.832,
+   "end": 17.132
+  },
+  {
+   "word": "games",
+   "start": 17.152,
+   "end": 17.516
+  },
+  {
+   "word": "had",
+   "start": 17.536,
+   "end": 17.772
+  },
+  {
+   "word": "three",
+   "start": 17.792,
+   "end": 18.092
+  },
+  {
+   "word": "goals",
+   "start": 18.112,
+   "end": 18.476
+  },
+  {
+   "word": "or",
+   "start": 18.496,
+   "end": 18.604
+  },
+  {
+   "word": "more.",
+   "start": 18.624,
+   "end": 18.86
+  },
+  {
+   "word": "Palace",
+   "start": 19.06,
+   "end": 19.432
+  },
+  {
+   "word": "and",
+   "start": 19.452,
+   "end": 19.627
+  },
+  {
+   "word": "United,",
+   "start": 19.647,
+   "end": 20.28
+  },
+  {
+   "word": "three",
+   "start": 20.48,
+   "end": 20.816
+  },
+  {
+   "word": "plus",
+   "start": 20.836,
+   "end": 21.173
+  },
+  {
+   "word": "goals.",
+   "start": 21.193,
+   "end": 21.6
+  },
+  {
+   "word": "Brighton",
+   "start": 21.86,
+   "end": 22.34
+  },
+  {
+   "word": "have",
+   "start": 22.36,
+   "end": 22.591
+  },
+  {
+   "word": "conceded",
+   "start": 22.611,
+   "end": 23.216
+  },
+  {
+   "word": "two",
+   "start": 23.236,
+   "end": 23.466
+  },
+  {
+   "word": "goals",
+   "start": 23.486,
+   "end": 23.842
+  },
+  {
+   "word": "in",
+   "start": 23.862,
+   "end": 24.029
+  },
+  {
+   "word": "six",
+   "start": 24.049,
+   "end": 24.342
+  },
+  {
+   "word": "home",
+   "start": 24.362,
+   "end": 24.655
+  },
+  {
+   "word": "games.",
+   "start": 24.675,
+   "end": 25.03
+  },
+  {
+   "word": "Brighton,",
+   "start": 25.23,
+   "end": 25.83
+  },
+  {
+   "word": "win",
+   "start": 26.03,
+   "end": 26.381
+  },
+  {
+   "word": "or",
+   "start": 26.401,
+   "end": 26.566
+  },
+  {
+   "word": "draw.",
+   "start": 26.586,
+   "end": 27.03
+  },
+  {
+   "word": "Which",
+   "start": 27.29,
+   "end": 27.57
+  },
+  {
+   "word": "leg",
+   "start": 27.59,
+   "end": 27.81
+  },
+  {
+   "word": "breaks",
+   "start": 27.83,
+   "end": 28.23
+  },
+  {
+   "word": "first?",
+   "start": 28.25,
+   "end": 28.59
+  },
+  {
+   "word": "Comment",
+   "start": 28.79,
+   "end": 29.31
+  },
+  {
+   "word": "your",
+   "start": 29.33,
+   "end": 29.541
+  },
+  {
+   "word": "pick.",
+   "start": 29.561,
+   "end": 29.85
+  }
+ ],
+ "duration": 30.07
+}
