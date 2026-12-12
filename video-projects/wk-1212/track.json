@@ -59,6 +59,16 @@
    "away": "Getafe",
    "type": "win",
    "team": "home"
+  },
+  {
+   "card": "Pick of the Weekend #7",
+   "label": "Inter to win v Torino",
+   "league": "ita.1",
+   "date": "20261213",
+   "home": "Internazionale",
+   "away": "Torino",
+   "type": "win",
+   "team": "home"
   }
  ]
 }
