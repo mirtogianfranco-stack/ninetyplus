@@ -1,0 +1,680 @@
+{
+ "words": [
+  {
+   "word": "Both",
+   "start": 0.03,
+   "end": 0.363
+  },
+  {
+   "word": "cards",
+   "start": 0.383,
+   "end": 0.786
+  },
+  {
+   "word": "landed.",
+   "start": 0.806,
+   "end": 1.28
+  },
+  {
+   "word": "Every",
+   "start": 1.48,
+   "end": 1.888
+  },
+  {
+   "word": "pick,",
+   "start": 1.908,
+   "end": 2.23
+  },
+  {
+   "word": "graded.",
+   "start": 2.43,
+   "end": 3.0
+  },
+  {
+   "word": "The",
+   "start": 3.26,
+   "end": 3.396
+  },
+  {
+   "word": "Premier",
+   "start": 3.416,
+   "end": 3.941
+  },
+  {
+   "word": "League",
+   "start": 3.961,
+   "end": 4.331
+  },
+  {
+   "word": "card.",
+   "start": 4.351,
+   "end": 4.72
+  },
+  {
+   "word": "Arsenal",
+   "start": 4.92,
+   "end": 5.441
+  },
+  {
+   "word": "beat",
+   "start": 5.461,
+   "end": 5.78
+  },
+  {
+   "word": "Bournemouth",
+   "start": 5.8,
+   "end": 6.389
+  },
+  {
+   "word": "four",
+   "start": 6.409,
+   "end": 6.659
+  },
+  {
+   "word": "one.",
+   "start": 6.679,
+   "end": 6.93
+  },
+  {
+   "word": "Brighton",
+   "start": 7.13,
+   "end": 7.739
+  },
+  {
+   "word": "beat",
+   "start": 7.759,
+   "end": 8.131
+  },
+  {
+   "word": "Everton",
+   "start": 8.151,
+   "end": 8.681
+  },
+  {
+   "word": "two",
+   "start": 8.701,
+   "end": 8.996
+  },
+  {
+   "word": "one.",
+   "start": 9.016,
+   "end": 9.31
+  },
+  {
+   "word": "And",
+   "start": 9.51,
+   "end": 9.692
+  },
+  {
+   "word": "Mateta",
+   "start": 9.712,
+   "end": 10.164
+  },
+  {
+   "word": "scored",
+   "start": 10.184,
+   "end": 10.568
+  },
+  {
+   "word": "twice",
+   "start": 10.588,
+   "end": 10.972
+  },
+  {
+   "word": "as",
+   "start": 10.992,
+   "end": 11.107
+  },
+  {
+   "word": "Palace",
+   "start": 11.127,
+   "end": 11.511
+  },
+  {
+   "word": "beat",
+   "start": 11.531,
+   "end": 11.848
+  },
+  {
+   "word": "United",
+   "start": 11.868,
+   "end": 12.521
+  },
+  {
+   "word": "two",
+   "start": 12.541,
+   "end": 12.791
+  },
+  {
+   "word": "one.",
+   "start": 12.811,
+   "end": 13.06
+  },
+  {
+   "word": "Three",
+   "start": 13.26,
+   "end": 13.622
+  },
+  {
+   "word": "from",
+   "start": 13.642,
+   "end": 13.928
+  },
+  {
+   "word": "three.",
+   "start": 13.948,
+   "end": 14.31
+  },
+  {
+   "word": "Landed.",
+   "start": 14.51,
+   "end": 15.14
+  },
+  {
+   "word": "A",
+   "start": 15.34,
+   "end": 15.502
+  },
+  {
+   "word": "perfect",
+   "start": 15.522,
+   "end": 15.986
+  },
+  {
+   "word": "start.",
+   "start": 16.006,
+   "end": 16.35
+  },
+  {
+   "word": "Best",
+   "start": 16.61,
+   "end": 16.972
+  },
+  {
+   "word": "of",
+   "start": 16.992,
+   "end": 17.125
+  },
+  {
+   "word": "the",
+   "start": 17.145,
+   "end": 17.278
+  },
+  {
+   "word": "rest.",
+   "start": 17.298,
+   "end": 17.66
+  },
+  {
+   "word": "Brian",
+   "start": 17.86,
+   "end": 18.316
+  },
+  {
+   "word": "White",
+   "start": 18.336,
+   "end": 18.657
+  },
+  {
+   "word": "scored",
+   "start": 18.677,
+   "end": 19.065
+  },
+  {
+   "word": "twice",
+   "start": 19.085,
+   "end": 19.473
+  },
+  {
+   "word": "for",
+   "start": 19.493,
+   "end": 19.678
+  },
+  {
+   "word": "Vancouver.",
+   "start": 19.698,
+   "end": 20.29
+  },
+  {
+   "word": "Lazio",
+   "start": 20.49,
+   "end": 21.036
+  },
+  {
+   "word": "beat",
+   "start": 21.056,
+   "end": 21.39
+  },
+  {
+   "word": "Roma",
+   "start": 21.41,
+   "end": 21.815
+  },
+  {
+   "word": "two",
+   "start": 21.835,
+   "end": 22.098
+  },
+  {
+   "word": "one",
+   "start": 22.118,
+   "end": 22.381
+  },
+  {
+   "word": "in",
+   "start": 22.401,
+   "end": 22.594
+  },
+  {
+   "word": "the",
+   "start": 22.614,
+   "end": 22.735
+  },
+  {
+   "word": "derby.",
+   "start": 22.755,
+   "end": 23.16
+  },
+  {
+   "word": "And",
+   "start": 23.36,
+   "end": 23.543
+  },
+  {
+   "word": "Getafe",
+   "start": 23.563,
+   "end": 24.016
+  },
+  {
+   "word": "still",
+   "start": 24.036,
+   "end": 24.354
+  },
+  {
+   "word": "could",
+   "start": 24.374,
+   "end": 24.624
+  },
+  {
+   "word": "not",
+   "start": 24.644,
+   "end": 24.894
+  },
+  {
+   "word": "score",
+   "start": 24.914,
+   "end": 25.232
+  },
+  {
+   "word": "away.",
+   "start": 25.252,
+   "end": 25.57
+  },
+  {
+   "word": "Three",
+   "start": 25.77,
+   "end": 26.132
+  },
+  {
+   "word": "from",
+   "start": 26.152,
+   "end": 26.438
+  },
+  {
+   "word": "three.",
+   "start": 26.458,
+   "end": 26.82
+  },
+  {
+   "word": "Landed.",
+   "start": 27.02,
+   "end": 27.65
+  },
+  {
+   "word": "Two",
+   "start": 27.85,
+   "end": 28.162
+  },
+  {
+   "word": "cards,",
+   "start": 28.182,
+   "end": 28.66
+  },
+  {
+   "word": "two",
+   "start": 28.86,
+   "end": 29.153
+  },
+  {
+   "word": "perfect.",
+   "start": 29.173,
+   "end": 29.78
+  },
+  {
+   "word": "Pick",
+   "start": 30.04,
+   "end": 30.328
+  },
+  {
+   "word": "of",
+   "start": 30.348,
+   "end": 30.481
+  },
+  {
+   "word": "the",
+   "start": 30.501,
+   "end": 30.635
+  },
+  {
+   "word": "weekend.",
+   "start": 30.655,
+   "end": 31.25
+  },
+  {
+   "word": "Inter",
+   "start": 31.45,
+   "end": 31.843
+  },
+  {
+   "word": "were",
+   "start": 31.863,
+   "end": 32.049
+  },
+  {
+   "word": "perfect",
+   "start": 32.069,
+   "end": 32.599
+  },
+  {
+   "word": "at",
+   "start": 32.619,
+   "end": 32.736
+  },
+  {
+   "word": "home,",
+   "start": 32.756,
+   "end": 33.08
+  },
+  {
+   "word": "then",
+   "start": 33.28,
+   "end": 33.55
+  },
+  {
+   "word": "drew",
+   "start": 33.57,
+   "end": 33.912
+  },
+  {
+   "word": "three",
+   "start": 33.933,
+   "end": 34.275
+  },
+  {
+   "word": "three",
+   "start": 34.295,
+   "end": 34.637
+  },
+  {
+   "word": "with",
+   "start": 34.658,
+   "end": 34.855
+  },
+  {
+   "word": "Torino.",
+   "start": 34.875,
+   "end": 35.58
+  },
+  {
+   "word": "Lautaro",
+   "start": 35.78,
+   "end": 36.363
+  },
+  {
+   "word": "scored",
+   "start": 36.383,
+   "end": 36.765
+  },
+  {
+   "word": "in",
+   "start": 36.785,
+   "end": 36.966
+  },
+  {
+   "word": "the",
+   "start": 36.986,
+   "end": 37.101
+  },
+  {
+   "word": "eighty",
+   "start": 37.121,
+   "end": 37.436
+  },
+  {
+   "word": "ninth",
+   "start": 37.456,
+   "end": 37.838
+  },
+  {
+   "word": "minute,",
+   "start": 37.858,
+   "end": 38.24
+  },
+  {
+   "word": "but",
+   "start": 38.44,
+   "end": 38.723
+  },
+  {
+   "word": "the",
+   "start": 38.743,
+   "end": 38.874
+  },
+  {
+   "word": "winner",
+   "start": 38.894,
+   "end": 39.253
+  },
+  {
+   "word": "never",
+   "start": 39.273,
+   "end": 39.631
+  },
+  {
+   "word": "came.",
+   "start": 39.651,
+   "end": 40.01
+  },
+  {
+   "word": "Six",
+   "start": 40.27,
+   "end": 40.634
+  },
+  {
+   "word": "and",
+   "start": 40.654,
+   "end": 40.864
+  },
+  {
+   "word": "one",
+   "start": 40.884,
+   "end": 41.172
+  },
+  {
+   "word": "on",
+   "start": 41.192,
+   "end": 41.402
+  },
+  {
+   "word": "the",
+   "start": 41.422,
+   "end": 41.556
+  },
+  {
+   "word": "weekend.",
+   "start": 41.576,
+   "end": 42.17
+  },
+  {
+   "word": "Seventy",
+   "start": 42.37,
+   "end": 42.958
+  },
+  {
+   "word": "and",
+   "start": 42.978,
+   "end": 43.187
+  },
+  {
+   "word": "thirty",
+   "start": 43.207,
+   "end": 43.643
+  },
+  {
+   "word": "four",
+   "start": 43.663,
+   "end": 43.947
+  },
+  {
+   "word": "on",
+   "start": 43.967,
+   "end": 44.175
+  },
+  {
+   "word": "the",
+   "start": 44.195,
+   "end": 44.328
+  },
+  {
+   "word": "season.",
+   "start": 44.348,
+   "end": 44.86
+  },
+  {
+   "word": "Pick",
+   "start": 45.06,
+   "end": 45.348
+  },
+  {
+   "word": "of",
+   "start": 45.368,
+   "end": 45.501
+  },
+  {
+   "word": "the",
+   "start": 45.521,
+   "end": 45.655
+  },
+  {
+   "word": "weekend,",
+   "start": 45.675,
+   "end": 46.27
+  },
+  {
+   "word": "five",
+   "start": 46.47,
+   "end": 46.888
+  },
+  {
+   "word": "and",
+   "start": 46.908,
+   "end": 47.15
+  },
+  {
+   "word": "two.",
+   "start": 47.17,
+   "end": 47.5
+  },
+  {
+   "word": "The",
+   "start": 47.76,
+   "end": 47.886
+  },
+  {
+   "word": "data",
+   "start": 47.906,
+   "end": 48.322
+  },
+  {
+   "word": "story",
+   "start": 48.342,
+   "end": 48.831
+  },
+  {
+   "word": "drops",
+   "start": 48.851,
+   "end": 49.268
+  },
+  {
+   "word": "Thursday,",
+   "start": 49.288,
+   "end": 49.85
+  },
+  {
+   "word": "and",
+   "start": 50.05,
+   "end": 50.233
+  },
+  {
+   "word": "Premier",
+   "start": 50.253,
+   "end": 50.707
+  },
+  {
+   "word": "League",
+   "start": 50.727,
+   "end": 51.046
+  },
+  {
+   "word": "picks",
+   "start": 51.066,
+   "end": 51.385
+  },
+  {
+   "word": "on",
+   "start": 51.405,
+   "end": 51.588
+  },
+  {
+   "word": "Friday.",
+   "start": 51.608,
+   "end": 52.13
+  },
+  {
+   "word": "Follow",
+   "start": 52.33,
+   "end": 52.653
+  },
+  {
+   "word": "so",
+   "start": 52.673,
+   "end": 52.882
+  },
+  {
+   "word": "you",
+   "start": 52.902,
+   "end": 53.054
+  },
+  {
+   "word": "do",
+   "start": 53.074,
+   "end": 53.283
+  },
+  {
+   "word": "not",
+   "start": 53.303,
+   "end": 53.512
+  },
+  {
+   "word": "miss",
+   "start": 53.532,
+   "end": 53.741
+  },
+  {
+   "word": "them.",
+   "start": 53.761,
+   "end": 53.97
+  }
+ ],
+ "duration": 54.19
+}
