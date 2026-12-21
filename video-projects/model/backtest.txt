@@ -1,0 +1,40 @@
+Games with a model number and closing odds: 4121  (11 Nov 2023 to 20 Dec 2026)
+
+BRIER (lower is better), model vs market, all games
+  3+ goals           model 0.2507   market 0.2359   n=4121
+  home win           model 0.2262   market 0.2036   n=4121
+  away win           model 0.2000   market 0.1814   n=4121
+  home win or draw   model 0.2000   market 0.1814   n=4121
+
+RULES  (ROI = profit per 1 unit staked at average closing odds)
+  market             rule                      picks   hit%   mkt%     ROI
+  3+ goals           edge > 0 (Dani)            2096   53.0   51.5    -2.5%
+  3+ goals           edge > 5 pts               1433   51.8   50.6    -3.0%
+  3+ goals           edge > 10 pts               846   49.4   49.4    -4.6%
+  3+ goals           model >= 75% (our style)    335   60.6   63.6   -10.8%
+  3+ goals           model >= 75% AND edge>0     320   59.7   62.8   -11.2%
+  2 goals or fewer   edge > 0 (Dani)            2022   44.7   44.4    -5.6%
+  2 goals or fewer   edge > 5 pts               1336   42.8   43.4    -6.9%
+  2 goals or fewer   edge > 10 pts               797   40.2   42.3   -11.2%
+  2 goals or fewer   model >= 75% (our style)     92   52.2   58.2   -14.0%
+  2 goals or fewer   model >= 75% AND edge>0      92   52.2   58.2   -14.0%
+  home win           edge > 0 (Dani)            1960   31.2   34.4   -18.1%
+  home win           edge > 5 pts               1386   28.0   31.6   -18.9%
+  home win           edge > 10 pts               846   26.0   29.4   -18.4%
+  home win           model >= 75% (our style)     87   73.6   74.9    -7.1%
+  home win           model >= 75% AND edge>0      55   65.5   69.9   -11.6%
+  away win           edge > 0 (Dani)            2118   22.0   23.6   -15.4%
+  away win           edge > 5 pts               1418   20.6   22.4   -19.0%
+  away win           edge > 10 pts               824   20.9   21.4   -11.6%
+  home win or draw   edge > 0 (Dani)            2003   58.7   60.6    -9.7%
+  home win or draw   edge > 5 pts               1363   54.3   56.2   -10.1%
+  home win or draw   edge > 10 pts               874   48.9   51.7   -12.3%
+  home win or draw   model >= 75% (our style)   1740   79.7   79.0    -4.3%
+  home win or draw   model >= 75% AND edge>0     977   73.6   73.4    -5.1%
+  away win or draw   edge > 0 (Dani)            2161   46.6   47.6    -9.1%
+  away win or draw   edge > 5 pts               1545   42.8   44.8   -11.0%
+  away win or draw   edge > 10 pts               974   38.6   40.8   -12.4%
+  away win or draw   model >= 75% (our style)    587   76.8   74.7    -3.4%
+  away win or draw   model >= 75% AND edge>0     367   68.7   68.7    -6.2%
+
+  both teams score: base rate 55.2%; when model >= 70%: 58.4% of 670 (no odds in the data, no ROI)

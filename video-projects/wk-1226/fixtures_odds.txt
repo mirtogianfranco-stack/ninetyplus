@@ -1,0 +1,39 @@
+eng.1|Sat 26 Dec 10:00 AM|Everton|Sunderland|-115|245|+340|2.5|+110|-140
+eng.1|Sat 26 Dec 10:00 AM|Fulham|Brighton & Hove Albion|+295|265|-115|2.5|-130|+100
+eng.1|Sat 26 Dec 10:00 AM|Ipswich Town|Brentford|+330|320|-140|2.5|-165|+130
+eng.1|Sat 26 Dec 10:00 AM|Tottenham Hotspur|AFC Bournemouth|+120|255|+215|2.5|-135|+105
+eng.1|Sat 26 Dec 12:30 PM|Hull City|Liverpool|+475|350|-195|2.5|-175|+135
+eng.1|Sat 26 Dec 3:00 PM|Newcastle United|Manchester City|+280|300|-120|3.5|+125|-165
+eng.1|Sat 26 Dec 7:30 AM|Aston Villa|Leeds United|+125|245|+205|2.5|-115|-110
+eng.1|Sun 27 Dec 11:30 AM|Manchester United|Nottingham Forest|+110|270|+220|2.5|-145|+115
+eng.1|Sun 27 Dec 2:00 PM|Crystal Palace|Arsenal|+550|370|-225|2.5|-175|+135
+eng.1|Sun 27 Dec 9:00 AM|Coventry City|Chelsea|+350|330|-150|3.5|+130|-170
+eng.1|Tue 29 Dec 2:30 PM|Hull City|Leeds United|+370|260|-140|2.5|+100|-135
+eng.1|Tue 29 Dec 2:30 PM|Tottenham Hotspur|Brighton & Hove Albion|+150|255|+160|2.5|-145|+105
+eng.1|Tue 29 Dec 3:15 PM|Everton|Manchester City|+350|300|-150|2.5|-170|+125
+eng.1|Wed 30 Dec 2:30 PM|Coventry City|Brentford|+275|300|-125|2.5|-175|+130
+eng.1|Wed 30 Dec 2:30 PM|Crystal Palace|AFC Bournemouth|+245|275|-105|2.5|-155|+115
+eng.1|Wed 30 Dec 2:30 PM|Fulham|Arsenal|+425|310|-170|2.5|-135|+100
+eng.1|Wed 30 Dec 2:30 PM|Manchester United|Sunderland|-165|300|+400|2.5|-135|+100
+eng.1|Wed 30 Dec 2:30 PM|Newcastle United|Nottingham Forest|+110|255|+225|2.5|-135|+100
+eng.1|Wed 30 Dec 3:15 PM|Aston Villa|Liverpool|+160|295|+135|3.5|+100|-135
+eng.1|Wed 30 Dec 3:15 PM|Ipswich Town|Chelsea|+330|320|-150|3.5|+135|-190
+esp.1|Sat 2 Jan 10:15 AM|Levante|Valencia|+155|235|+165|2.5|-110|-120
+esp.1|Sat 2 Jan 12:30 PM|Real Sociedad|Osasuna|-155|300|+360|2.5|-165|+120
+esp.1|Sat 2 Jan 3:00 PM|Espanyol|Barcelona|+850|550|-425|3.5|-120|-110
+esp.1|Sat 2 Jan 8:00 AM|Rayo Vallecano|Atlético Madrid|+330|285|-135|2.5|-140|+105
+esp.1|Sun 3 Jan 10:15 AM|Real Madrid|Getafe|-1100|950|+1700|3.5|-120|-110
+esp.1|Sun 3 Jan 12:30 PM|Málaga|Elche|+155|245|+155|2.5|-140|+100
+esp.1|Sun 3 Jan 12:30 PM|Racing Santander|Athletic Club|+320|300|-140|3.5|+125|-170
+esp.1|Sun 3 Jan 3:00 PM|Celta Vigo|Deportivo|-120|250|+320|2.5|+100|-135
+esp.1|Sun 3 Jan 8:00 AM|Villarreal|Sevilla|-105|275|+250|2.5|-170|+125
+ita.1|Sat 2 Jan 12:00 PM|AS Roma|Frosinone|-300|450|+500|4.5|+120|-170
+ita.1|Sat 2 Jan 2:45 PM|Monza|AC Milan|+330|260|-145|2.5|-135|-105
+ita.1|Sat 2 Jan 6:30 AM|Cagliari|Genoa|+165|185|+165|2.5|+140|-195
+ita.1|Sat 2 Jan 9:00 AM|Fiorentina|Lazio|+195|255|+110|2.5|-160|+115
+ita.1|Sat 2 Jan 9:00 AM|Torino|Venezia|+115|220|+205|2.5|-110|-125
+ita.1|Sun 3 Jan 12:00 PM|Parma|Napoli|+600|350|-280|2.5|-170|+120
+ita.1|Sun 3 Jan 2:45 PM|Bologna|Juventus|+245|215|+100|2.5|+110|-150
+ita.1|Sun 3 Jan 6:30 AM|Internazionale|Sassuolo|-525|550|+800|3.5|-125|-110
+ita.1|Sun 3 Jan 9:00 AM|Como|Lecce|-390|450|+700|3.5|+120|-165
+ita.1|Sun 3 Jan 9:00 AM|Udinese|Atalanta|+210|245|+100|2.5|-160|+115

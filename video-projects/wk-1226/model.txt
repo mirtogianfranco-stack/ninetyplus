@@ -1,0 +1,312 @@
+Sat 26 Dec 10:00 AM  Everton v Sunderland
+   home win           model   40%  market   51%  edge  -11  dec 1.87
+   home win or draw   model   75%  market   78%  edge   -3  dec 1.21  << CONSENSUS
+   away win or draw   model   60%  market   49%  edge  +11  dec 1.93
+   away win           model   25%  market   22%  edge   +3  dec 4.40
+   3+ goals           model   55%  market   45%  edge  +10  dec 2.10
+   2 goals or fewer   model   45%  market   55%  edge  -10  dec 1.71
+   both teams score   model   70%  market    --
+Sat 26 Dec 10:00 AM  Fulham v Brighton & Hove Al
+   home win           model   40%  market   24%  edge  +16  dec 3.95
+   home win or draw   model   60%  market   50%  edge  +10  dec 1.90
+   away win or draw   model   60%  market   76%  edge  -16  dec 1.24
+   away win           model   40%  market   50%  edge  -10  dec 1.87
+   3+ goals           model   30%  market   53%  edge  -23  dec 1.77
+   2 goals or fewer   model   70%  market   47%  edge  +23  dec 2.00
+   both teams score   model   35%  market    --
+Sat 26 Dec 10:00 AM  Ipswich Town v Brentford
+   home win           model   25%  market   22%  edge   +3  dec 4.30
+   home win or draw   model   60%  market   45%  edge  +15  dec 2.12
+   away win or draw   model   75%  market   78%  edge   -3  dec 1.22  << CONSENSUS
+   away win           model   40%  market   55%  edge  -15  dec 1.71
+   3+ goals           model   60%  market   59%  edge   +1  dec 1.61
+   2 goals or fewer   model   40%  market   41%  edge   -1  dec 2.30
+   both teams score   model   60%  market    --
+Sat 26 Dec 10:00 AM  Tottenham Hotspur v AFC Bournemouth
+   home win           model   35%  market   43%  edge   -8  dec 2.20
+   home win or draw   model   65%  market   70%  edge   -5  dec 1.36
+   away win or draw   model   65%  market   57%  edge   +8  dec 1.67
+   away win           model   35%  market   30%  edge   +5  dec 3.15
+   3+ goals           model   50%  market   54%  edge   -4  dec 1.74
+   2 goals or fewer   model   50%  market   46%  edge   +4  dec 2.05
+   both teams score   model   65%  market    --
+Sat 26 Dec 12:30 PM  Hull City v Liverpool
+   home win           model   33%  market   16%  edge  +17  dec 5.75
+   home win or draw   model   72%  market   37%  edge  +35  dec 2.52
+   away win or draw   model   67%  market   84%  edge  -17  dec 1.13
+   away win           model   28%  market   63%  edge  -35  dec 1.51
+   3+ goals           model   50%  market   60%  edge  -10  dec 1.57
+   2 goals or fewer   model   50%  market   40%  edge  +10  dec 2.35
+   both teams score   model   61%  market    --
+Sat 26 Dec 3:00 PM   Newcastle United v Manchester City
+   home win           model   30%  market   25%  edge   +5  dec 3.80
+   home win or draw   model   65%  market   48%  edge  +17  dec 1.95
+   away win or draw   model   70%  market   75%  edge   -5  dec 1.26  << CONSENSUS
+   away win           model   35%  market   52%  edge  -17  dec 1.83
+   3+ goals           model   65%  market    --
+   2 goals or fewer   model   35%  market    --
+   both teams score   model   70%  market    --
+Sat 26 Dec 7:30 AM   Aston Villa v Leeds United
+   home win           model   35%  market   42%  edge   -7  dec 2.25
+   home win or draw   model   75%  market   69%  edge   +6  dec 1.36
+   away win or draw   model   65%  market   58%  edge   +7  dec 1.62
+   away win           model   25%  market   31%  edge   -6  dec 3.05
+   3+ goals           model   50%  market   51%  edge   -1  dec 1.87
+   2 goals or fewer   model   50%  market   49%  edge   +1  dec 1.91
+   both teams score   model   60%  market    --
+Sun 27 Dec 11:30 AM  Manchester United v Nottingham Forest
+   home win           model   45%  market   45%  edge   +0  dec 2.10
+   home win or draw   model   75%  market   70%  edge   +5  dec 1.34  << CONSENSUS
+   away win or draw   model   55%  market   55%  edge   -0  dec 1.72
+   away win           model   25%  market   30%  edge   -5  dec 3.20
+   3+ goals           model   70%  market   56%  edge  +14  dec 1.69
+   2 goals or fewer   model   30%  market   44%  edge  -14  dec 2.15
+   both teams score   model   75%  market    --
+Sun 27 Dec 2:00 PM   Crystal Palace v Arsenal
+   home win           model   15%  market   15%  edge   +0  dec 6.50
+   home win or draw   model   40%  market   35%  edge   +5  dec 2.73
+   away win or draw   model   85%  market   85%  edge   -0  dec 1.10  << CONSENSUS
+   away win           model   60%  market   65%  edge   -5  dec 1.44
+   3+ goals           model   55%  market   60%  edge   -5  dec 1.57
+   2 goals or fewer   model   45%  market   40%  edge   +5  dec 2.35
+   both teams score   model   60%  market    --
+Sun 27 Dec 9:00 AM   Coventry City v Chelsea
+   home win           model   56%  market   21%  edge  +34  dec 4.50
+   home win or draw   model   67%  market   43%  edge  +24  dec 2.20
+   away win or draw   model   44%  market   79%  edge  -34  dec 1.20
+   away win           model   33%  market   57%  edge  -24  dec 1.67
+   3+ goals           model   67%  market    --
+   2 goals or fewer   model   33%  market    --
+   both teams score   model   50%  market    --
+Tue 29 Dec 2:30 PM   Hull City v Leeds United
+   home win           model   39%  market   20%  edge  +19  dec 4.70
+   home win or draw   model   89%  market   46%  edge  +43  dec 2.04
+   away win or draw   model   61%  market   80%  edge  -19  dec 1.16
+   away win           model   11%  market   54%  edge  -43  dec 1.71
+   3+ goals           model   28%  market   47%  edge  -19  dec 2.00
+   2 goals or fewer   model   72%  market   53%  edge  +19  dec 1.74
+   both teams score   model   44%  market    --
+Tue 29 Dec 2:30 PM   Tottenham Hotspur v Brighton & Hove Al
+   home win           model   45%  market   38%  edge   +7  dec 2.50
+   home win or draw   model   75%  market   64%  edge  +11  dec 1.47
+   away win or draw   model   55%  market   62%  edge   -7  dec 1.50
+   away win           model   25%  market   36%  edge  -11  dec 2.60
+   3+ goals           model   25%  market   55%  edge  -30  dec 1.69
+   2 goals or fewer   model   75%  market   45%  edge  +30  dec 2.05
+   both teams score   model   35%  market    --
+Tue 29 Dec 3:15 PM   Everton v Manchester City
+   home win           model   25%  market   21%  edge   +4  dec 4.50
+   home win or draw   model   65%  market   44%  edge  +21  dec 2.12
+   away win or draw   model   75%  market   79%  edge   -4  dec 1.18  << CONSENSUS
+   away win           model   35%  market   56%  edge  -21  dec 1.67
+   3+ goals           model   60%  market   59%  edge   +1  dec 1.59
+   2 goals or fewer   model   40%  market   41%  edge   -1  dec 2.25
+   both teams score   model   70%  market    --
+Wed 30 Dec 2:30 PM   Coventry City v Brentford
+   home win           model   39%  market   25%  edge  +14  dec 3.75
+   home win or draw   model   67%  market   48%  edge  +18  dec 1.94
+   away win or draw   model   61%  market   75%  edge  -14  dec 1.24
+   away win           model   33%  market   52%  edge  -18  dec 1.80
+   3+ goals           model   56%  market   59%  edge   -4  dec 1.57
+   2 goals or fewer   model   44%  market   41%  edge   +4  dec 2.30
+   both teams score   model   50%  market    --
+Wed 30 Dec 2:30 PM   Crystal Palace v AFC Bournemouth
+   home win           model   25%  market   27%  edge   -2  dec 3.45
+   home win or draw   model   45%  market   52%  edge   -7  dec 1.80
+   away win or draw   model   75%  market   73%  edge   +2  dec 1.28  << CONSENSUS
+   away win           model   55%  market   48%  edge   +7  dec 1.95
+   3+ goals           model   80%  market   57%  edge  +23  dec 1.65
+   2 goals or fewer   model   20%  market   43%  edge  -23  dec 2.15
+   both teams score   model   80%  market    --
+Wed 30 Dec 2:30 PM   Fulham v Arsenal
+   home win           model   20%  market   18%  edge   +2  dec 5.25
+   home win or draw   model   45%  market   41%  edge   +4  dec 2.30
+   away win or draw   model   80%  market   82%  edge   -2  dec 1.14  << CONSENSUS
+   away win           model   55%  market   59%  edge   -4  dec 1.59
+   3+ goals           model   30%  market   53%  edge  -23  dec 1.74
+   2 goals or fewer   model   70%  market   47%  edge  +23  dec 2.00
+   both teams score   model   45%  market    --
+Wed 30 Dec 2:30 PM   Manchester United v Sunderland
+   home win           model   50%  market   58%  edge   -8  dec 1.61
+   home win or draw   model   75%  market   81%  edge   -6  dec 1.15  << CONSENSUS
+   away win or draw   model   50%  market   42%  edge   +8  dec 2.22
+   away win           model   25%  market   19%  edge   +6  dec 5.00
+   3+ goals           model   65%  market   53%  edge  +12  dec 1.74
+   2 goals or fewer   model   35%  market   47%  edge  -12  dec 2.00
+   both teams score   model   70%  market    --
+Wed 30 Dec 2:30 PM   Newcastle United v Nottingham Forest
+   home win           model   40%  market   45%  edge   -5  dec 2.10
+   home win or draw   model   75%  market   71%  edge   +4  dec 1.32  << CONSENSUS
+   away win or draw   model   60%  market   55%  edge   +5  dec 1.70
+   away win           model   25%  market   29%  edge   -4  dec 3.25
+   3+ goals           model   65%  market   53%  edge  +12  dec 1.74
+   2 goals or fewer   model   35%  market   47%  edge  -12  dec 2.00
+   both teams score   model   75%  market    --
+Wed 30 Dec 3:15 PM   Aston Villa v Liverpool
+   home win           model   30%  market   36%  edge   -6  dec 2.60
+   home win or draw   model   60%  market   60%  edge   +0  dec 1.57
+   away win or draw   model   70%  market   64%  edge   +6  dec 1.47
+   away win           model   40%  market   40%  edge   -0  dec 2.35
+   3+ goals           model   70%  market    --
+   2 goals or fewer   model   30%  market    --
+   both teams score   model   75%  market    --
+Wed 30 Dec 3:15 PM   Ipswich Town v Chelsea
+   home win           model   40%  market   22%  edge  +18  dec 4.30
+   home win or draw   model   60%  market   44%  edge  +16  dec 2.12
+   away win or draw   model   60%  market   78%  edge  -18  dec 1.19
+   away win           model   40%  market   56%  edge  -16  dec 1.67
+   3+ goals           model   70%  market    --
+   2 goals or fewer   model   30%  market    --
+   both teams score   model   60%  market    --
+Sat 2 Jan 10:15 AM   Levante v Valencia
+   home win           model   30%  market   37%  edge   -7  dec 2.55
+   home win or draw   model   55%  market   65%  edge  -10  dec 1.45
+   away win or draw   model   70%  market   63%  edge   +7  dec 1.48
+   away win           model   45%  market   35%  edge  +10  dec 2.65
+   3+ goals           model   60%  market   49%  edge  +11  dec 1.91
+   2 goals or fewer   model   40%  market   51%  edge  -11  dec 1.83
+   both teams score   model   60%  market    --
+Sat 2 Jan 12:30 PM   Real Sociedad v Osasuna
+   home win           model   65%  market   57%  edge   +8  dec 1.65
+   home win or draw   model   75%  market   80%  edge   -5  dec 1.17  << CONSENSUS
+   away win or draw   model   35%  market   43%  edge   -8  dec 2.14
+   away win           model   25%  market   20%  edge   +5  dec 4.60
+   3+ goals           model   70%  market   58%  edge  +12  dec 1.61
+   2 goals or fewer   model   30%  market   42%  edge  -12  dec 2.20
+   both teams score   model   55%  market    --
+Sat 2 Jan 3:00 PM    Espanyol v Barcelona
+   home win           model   20%  market   10%  edge  +10  dec 9.50
+   home win or draw   model   45%  market   24%  edge  +21  dec 3.86
+   away win or draw   model   80%  market   90%  edge  -10  dec 1.04  << CONSENSUS
+   away win           model   55%  market   76%  edge  -21  dec 1.24
+   3+ goals           model   60%  market    --
+   2 goals or fewer   model   40%  market    --
+   both teams score   model   55%  market    --
+Sat 2 Jan 8:00 AM    Rayo Vallecano v Atlético Madrid
+   home win           model   40%  market   22%  edge  +18  dec 4.30
+   home win or draw   model   45%  market   46%  edge   -1  dec 2.03
+   away win or draw   model   60%  market   78%  edge  -18  dec 1.20
+   away win           model   55%  market   54%  edge   +1  dec 1.74
+   3+ goals           model   70%  market   54%  edge  +16  dec 1.71
+   2 goals or fewer   model   30%  market   46%  edge  -16  dec 2.05
+   both teams score   model   45%  market    --
+Sun 3 Jan 10:15 AM   Real Madrid v Getafe
+   home win           model   85%  market   86%  edge   -1  dec 1.09  << CONSENSUS
+   home win or draw   model   95%  market   95%  edge   +0  dec 0.99  << CONSENSUS
+   away win or draw   model   15%  market   14%  edge   +1  dec 6.63
+   away win           model    5%  market    5%  edge   -0  dec 18.00
+   3+ goals           model   55%  market    --
+   2 goals or fewer   model   45%  market    --
+   both teams score   model   30%  market    --
+Sun 3 Jan 12:30 PM   Málaga v Elche
+   home win           model   17%  market   37%  edge  -20  dec 2.55
+   home win or draw   model   61%  market   63%  edge   -2  dec 1.47
+   away win or draw   model   83%  market   63%  edge  +20  dec 1.47
+   away win           model   39%  market   37%  edge   +2  dec 2.55
+   3+ goals           model   44%  market   54%  edge   -9  dec 1.71
+   2 goals or fewer   model   56%  market   46%  edge   +9  dec 2.00
+   both teams score   model   67%  market    --
+Sun 3 Jan 12:30 PM   Racing Santander v Athletic Club
+   home win           model   44%  market   22%  edge  +22  dec 4.20
+   home win or draw   model   72%  market   46%  edge  +27  dec 2.05
+   away win or draw   model   56%  market   78%  edge  -22  dec 1.20
+   away win           model   28%  market   54%  edge  -27  dec 1.71
+   3+ goals           model   67%  market    --
+   2 goals or fewer   model   33%  market    --
+   both teams score   model   67%  market    --
+Sun 3 Jan 3:00 PM    Celta Vigo v Deportivo
+   home win           model   33%  market   51%  edge  -18  dec 1.83
+   home win or draw   model   67%  market   78%  edge  -11  dec 1.20
+   away win or draw   model   67%  market   49%  edge  +18  dec 1.91
+   away win           model   33%  market   22%  edge  +11  dec 4.20
+   3+ goals           model   44%  market   47%  edge   -2  dec 2.00
+   2 goals or fewer   model   56%  market   53%  edge   +2  dec 1.74
+   both teams score   model   56%  market    --
+Sun 3 Jan 8:00 AM    Villarreal v Sevilla
+   home win           model   40%  market   48%  edge   -8  dec 1.95
+   home win or draw   model   60%  market   73%  edge  -13  dec 1.28
+   away win or draw   model   60%  market   52%  edge   +8  dec 1.81
+   away win           model   40%  market   27%  edge  +13  dec 3.50
+   3+ goals           model   60%  market   59%  edge   +1  dec 1.59
+   2 goals or fewer   model   40%  market   41%  edge   -1  dec 2.25
+   both teams score   model   65%  market    --
+Sat 2 Jan 12:00 PM   AS Roma v Frosinone
+   home win           model   55%  market   68%  edge  -13  dec 1.33
+   home win or draw   model   80%  market   85%  edge   -5  dec 1.07  << CONSENSUS
+   away win or draw   model   45%  market   32%  edge  +13  dec 2.87
+   away win           model   20%  market   15%  edge   +5  dec 6.00
+   3+ goals           model   65%  market    --
+   2 goals or fewer   model   35%  market    --
+   both teams score   model   35%  market    --
+Sat 2 Jan 2:45 PM    Monza v AC Milan
+   home win           model   25%  market   21%  edge   +4  dec 4.30
+   home win or draw   model   45%  market   46%  edge   -1  dec 1.96
+   away win or draw   model   75%  market   79%  edge   -4  dec 1.15  << CONSENSUS
+   away win           model   55%  market   54%  edge   +1  dec 1.69
+   3+ goals           model   55%  market   53%  edge   +2  dec 1.74
+   2 goals or fewer   model   45%  market   47%  edge   -2  dec 1.95
+   both teams score   model   55%  market    --
+Sat 2 Jan 6:30 AM    Cagliari v Genoa
+   home win           model   50%  market   34%  edge  +16  dec 2.65
+   home win or draw   model   70%  market   66%  edge   +4  dec 1.37
+   away win or draw   model   50%  market   66%  edge  -16  dec 1.37
+   away win           model   30%  market   34%  edge   -4  dec 2.65
+   3+ goals           model   30%  market   39%  edge   -9  dec 2.40
+   2 goals or fewer   model   70%  market   61%  edge   +9  dec 1.51
+   both teams score   model   25%  market    --
+Sat 2 Jan 9:00 AM    Fiorentina v Lazio
+   home win           model   10%  market   31%  edge  -21  dec 2.95
+   home win or draw   model   40%  market   57%  edge  -17  dec 1.61
+   away win or draw   model   90%  market   69%  edge  +21  dec 1.32
+   away win           model   60%  market   43%  edge  +17  dec 2.10
+   3+ goals           model   65%  market   57%  edge   +8  dec 1.62
+   2 goals or fewer   model   35%  market   43%  edge   -8  dec 2.15
+   both teams score   model   70%  market    --
+Sat 2 Jan 9:00 AM    Torino v Venezia
+   home win           model   55%  market   42%  edge  +13  dec 2.15
+   home win or draw   model   80%  market   70%  edge  +10  dec 1.29  << CONSENSUS
+   away win or draw   model   45%  market   58%  edge  -13  dec 1.56
+   away win           model   20%  market   30%  edge  -10  dec 3.05
+   3+ goals           model   60%  market   49%  edge  +11  dec 1.91
+   2 goals or fewer   model   40%  market   51%  edge  -11  dec 1.80
+   both teams score   model   60%  market    --
+Sun 3 Jan 12:00 PM   Parma v Napoli
+   home win           model   30%  market   13%  edge  +17  dec 7.00
+   home win or draw   model   60%  market   33%  edge  +27  dec 2.74
+   away win or draw   model   70%  market   87%  edge  -17  dec 1.04  << CONSENSUS
+   away win           model   40%  market   67%  edge  -27  dec 1.36
+   3+ goals           model   45%  market   58%  edge  -13  dec 1.59
+   2 goals or fewer   model   55%  market   42%  edge  +13  dec 2.20
+   both teams score   model   45%  market    --
+Sun 3 Jan 2:45 PM    Bologna v Juventus
+   home win           model   25%  market   26%  edge   -1  dec 3.45
+   home win or draw   model   65%  market   55%  edge  +10  dec 1.65
+   away win or draw   model   75%  market   74%  edge   +1  dec 1.22  << CONSENSUS
+   away win           model   35%  market   45%  edge  -10  dec 2.00
+   3+ goals           model   45%  market   44%  edge   +1  dec 2.10
+   2 goals or fewer   model   55%  market   56%  edge   -1  dec 1.67
+   both teams score   model   50%  market    --
+Sun 3 Jan 6:30 AM    Internazionale v Sassuolo
+   home win           model   80%  market   76%  edge   +4  dec 1.19  << CONSENSUS
+   home win or draw   model   95%  market   90%  edge   +5  dec 1.01  << CONSENSUS
+   away win or draw   model   20%  market   24%  edge   -4  dec 3.77
+   away win           model    5%  market   10%  edge   -5  dec 9.00
+   3+ goals           model   70%  market    --
+   2 goals or fewer   model   30%  market    --
+   both teams score   model   60%  market    --
+Sun 3 Jan 9:00 AM    Como v Lecce
+   home win           model   55%  market   72%  edge  -17  dec 1.26
+   home win or draw   model   70%  market   89%  edge  -19  dec 1.02  << CONSENSUS
+   away win or draw   model   45%  market   28%  edge  +17  dec 3.26
+   away win           model   30%  market   11%  edge  +19  dec 8.00
+   3+ goals           model   50%  market    --
+   2 goals or fewer   model   50%  market    --
+   both teams score   model   35%  market    --
+Sun 3 Jan 9:00 AM    Udinese v Atalanta
+   home win           model   30%  market   29%  edge   +1  dec 3.10
+   home win or draw   model   50%  market   55%  edge   -5  dec 1.63
+   away win or draw   model   70%  market   71%  edge   -1  dec 1.27  << CONSENSUS
+   away win           model   50%  market   45%  edge   +5  dec 2.00
+   3+ goals           model   55%  market   57%  edge   -2  dec 1.62
+   2 goals or fewer   model   45%  market   43%  edge   +2  dec 2.15
+   both teams score   model   60%  market    --
