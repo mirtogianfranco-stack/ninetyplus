@@ -1,0 +1,290 @@
+{
+ "words": [
+  {
+   "word": "Pick",
+   "start": 0.03,
+   "end": 0.318
+  },
+  {
+   "word": "of",
+   "start": 0.338,
+   "end": 0.471
+  },
+  {
+   "word": "the",
+   "start": 0.491,
+   "end": 0.625
+  },
+  {
+   "word": "weekend,",
+   "start": 0.645,
+   "end": 1.24
+  },
+  {
+   "word": "number",
+   "start": 1.44,
+   "end": 1.894
+  },
+  {
+   "word": "eight,",
+   "start": 1.914,
+   "end": 2.21
+  },
+  {
+   "word": "and",
+   "start": 2.41,
+   "end": 2.604
+  },
+  {
+   "word": "the",
+   "start": 2.624,
+   "end": 2.747
+  },
+  {
+   "word": "leaders",
+   "start": 2.767,
+   "end": 3.246
+  },
+  {
+   "word": "hit",
+   "start": 3.266,
+   "end": 3.531
+  },
+  {
+   "word": "the",
+   "start": 3.551,
+   "end": 3.673
+  },
+  {
+   "word": "road.",
+   "start": 3.693,
+   "end": 4.03
+  },
+  {
+   "word": "Arsenal",
+   "start": 4.29,
+   "end": 4.865
+  },
+  {
+   "word": "are",
+   "start": 4.885,
+   "end": 5.013
+  },
+  {
+   "word": "top",
+   "start": 5.033,
+   "end": 5.311
+  },
+  {
+   "word": "of",
+   "start": 5.331,
+   "end": 5.459
+  },
+  {
+   "word": "the",
+   "start": 5.479,
+   "end": 5.608
+  },
+  {
+   "word": "Premier",
+   "start": 5.628,
+   "end": 6.128
+  },
+  {
+   "word": "League,",
+   "start": 6.148,
+   "end": 6.5
+  },
+  {
+   "word": "and",
+   "start": 6.7,
+   "end": 6.878
+  },
+  {
+   "word": "they",
+   "start": 6.898,
+   "end": 7.077
+  },
+  {
+   "word": "have",
+   "start": 7.097,
+   "end": 7.342
+  },
+  {
+   "word": "lost",
+   "start": 7.362,
+   "end": 7.672
+  },
+  {
+   "word": "one",
+   "start": 7.692,
+   "end": 7.937
+  },
+  {
+   "word": "of",
+   "start": 7.957,
+   "end": 8.069
+  },
+  {
+   "word": "their",
+   "start": 8.089,
+   "end": 8.268
+  },
+  {
+   "word": "eight",
+   "start": 8.288,
+   "end": 8.532
+  },
+  {
+   "word": "away",
+   "start": 8.552,
+   "end": 8.863
+  },
+  {
+   "word": "games.",
+   "start": 8.883,
+   "end": 9.26
+  },
+  {
+   "word": "Crystal",
+   "start": 9.52,
+   "end": 9.996
+  },
+  {
+   "word": "Palace",
+   "start": 10.016,
+   "end": 10.368
+  },
+  {
+   "word": "have",
+   "start": 10.388,
+   "end": 10.615
+  },
+  {
+   "word": "lost",
+   "start": 10.635,
+   "end": 10.925
+  },
+  {
+   "word": "five",
+   "start": 10.945,
+   "end": 11.235
+  },
+  {
+   "word": "of",
+   "start": 11.255,
+   "end": 11.359
+  },
+  {
+   "word": "their",
+   "start": 11.379,
+   "end": 11.545
+  },
+  {
+   "word": "seven",
+   "start": 11.565,
+   "end": 11.917
+  },
+  {
+   "word": "home",
+   "start": 11.937,
+   "end": 12.227
+  },
+  {
+   "word": "games",
+   "start": 12.247,
+   "end": 12.598
+  },
+  {
+   "word": "this",
+   "start": 12.618,
+   "end": 12.846
+  },
+  {
+   "word": "season.",
+   "start": 12.866,
+   "end": 13.28
+  },
+  {
+   "word": "Arsenal",
+   "start": 13.54,
+   "end": 14.112
+  },
+  {
+   "word": "to",
+   "start": 14.132,
+   "end": 14.334
+  },
+  {
+   "word": "win.",
+   "start": 14.354,
+   "end": 14.63
+  },
+  {
+   "word": "Pick",
+   "start": 14.89,
+   "end": 15.178
+  },
+  {
+   "word": "of",
+   "start": 15.198,
+   "end": 15.332
+  },
+  {
+   "word": "the",
+   "start": 15.352,
+   "end": 15.486
+  },
+  {
+   "word": "weekend",
+   "start": 15.506,
+   "end": 16.102
+  },
+  {
+   "word": "is",
+   "start": 16.122,
+   "end": 16.256
+  },
+  {
+   "word": "five",
+   "start": 16.276,
+   "end": 16.641
+  },
+  {
+   "word": "and",
+   "start": 16.661,
+   "end": 16.872
+  },
+  {
+   "word": "two.",
+   "start": 16.892,
+   "end": 17.18
+  },
+  {
+   "word": "Riding",
+   "start": 17.38,
+   "end": 17.888
+  },
+  {
+   "word": "with",
+   "start": 17.908,
+   "end": 18.114
+  },
+  {
+   "word": "us?",
+   "start": 18.134,
+   "end": 18.34
+  },
+  {
+   "word": "Comment",
+   "start": 18.54,
+   "end": 19.037
+  },
+  {
+   "word": "below.",
+   "start": 19.057,
+   "end": 19.48
+  }
+ ],
+ "duration": 19.7
+}

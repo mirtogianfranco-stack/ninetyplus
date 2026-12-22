@@ -1,0 +1,345 @@
+{
+ "words": [
+  {
+   "word": "Boxing",
+   "start": 0.03,
+   "end": 0.539
+  },
+  {
+   "word": "Day",
+   "start": 0.559,
+   "end": 0.842
+  },
+  {
+   "word": "card,",
+   "start": 0.862,
+   "end": 1.22
+  },
+  {
+   "word": "and",
+   "start": 1.42,
+   "end": 1.607
+  },
+  {
+   "word": "two",
+   "start": 1.627,
+   "end": 1.884
+  },
+  {
+   "word": "teams",
+   "start": 1.904,
+   "end": 2.298
+  },
+  {
+   "word": "who",
+   "start": 2.318,
+   "end": 2.575
+  },
+  {
+   "word": "hardly",
+   "start": 2.595,
+   "end": 3.058
+  },
+  {
+   "word": "ever",
+   "start": 3.078,
+   "end": 3.335
+  },
+  {
+   "word": "lose.",
+   "start": 3.355,
+   "end": 3.68
+  },
+  {
+   "word": "Brentford",
+   "start": 3.94,
+   "end": 4.463
+  },
+  {
+   "word": "have",
+   "start": 4.483,
+   "end": 4.705
+  },
+  {
+   "word": "lost",
+   "start": 4.725,
+   "end": 5.007
+  },
+  {
+   "word": "one",
+   "start": 5.027,
+   "end": 5.248
+  },
+  {
+   "word": "of",
+   "start": 5.268,
+   "end": 5.369
+  },
+  {
+   "word": "their",
+   "start": 5.389,
+   "end": 5.55
+  },
+  {
+   "word": "seven",
+   "start": 5.57,
+   "end": 5.912
+  },
+  {
+   "word": "away",
+   "start": 5.932,
+   "end": 6.214
+  },
+  {
+   "word": "games",
+   "start": 6.234,
+   "end": 6.576
+  },
+  {
+   "word": "this",
+   "start": 6.596,
+   "end": 6.817
+  },
+  {
+   "word": "season.",
+   "start": 6.837,
+   "end": 7.24
+  },
+  {
+   "word": "Brentford,",
+   "start": 7.44,
+   "end": 8.1
+  },
+  {
+   "word": "win",
+   "start": 8.3,
+   "end": 8.651
+  },
+  {
+   "word": "or",
+   "start": 8.671,
+   "end": 8.836
+  },
+  {
+   "word": "draw.",
+   "start": 8.856,
+   "end": 9.3
+  },
+  {
+   "word": "Everton",
+   "start": 9.56,
+   "end": 10.016
+  },
+  {
+   "word": "have",
+   "start": 10.036,
+   "end": 10.288
+  },
+  {
+   "word": "lost",
+   "start": 10.308,
+   "end": 10.628
+  },
+  {
+   "word": "one",
+   "start": 10.648,
+   "end": 10.9
+  },
+  {
+   "word": "of",
+   "start": 10.92,
+   "end": 11.036
+  },
+  {
+   "word": "seven",
+   "start": 11.056,
+   "end": 11.444
+  },
+  {
+   "word": "at",
+   "start": 11.464,
+   "end": 11.58
+  },
+  {
+   "word": "home,",
+   "start": 11.6,
+   "end": 11.92
+  },
+  {
+   "word": "and",
+   "start": 12.12,
+   "end": 12.297
+  },
+  {
+   "word": "Sunderland",
+   "start": 12.317,
+   "end": 12.956
+  },
+  {
+   "word": "have",
+   "start": 12.976,
+   "end": 13.219
+  },
+  {
+   "word": "lost",
+   "start": 13.239,
+   "end": 13.548
+  },
+  {
+   "word": "five",
+   "start": 13.568,
+   "end": 13.877
+  },
+  {
+   "word": "of",
+   "start": 13.897,
+   "end": 14.009
+  },
+  {
+   "word": "eight",
+   "start": 14.029,
+   "end": 14.272
+  },
+  {
+   "word": "on",
+   "start": 14.292,
+   "end": 14.469
+  },
+  {
+   "word": "the",
+   "start": 14.489,
+   "end": 14.601
+  },
+  {
+   "word": "road.",
+   "start": 14.621,
+   "end": 14.93
+  },
+  {
+   "word": "Everton,",
+   "start": 15.13,
+   "end": 15.75
+  },
+  {
+   "word": "win",
+   "start": 15.95,
+   "end": 16.301
+  },
+  {
+   "word": "or",
+   "start": 16.321,
+   "end": 16.486
+  },
+  {
+   "word": "draw.",
+   "start": 16.506,
+   "end": 16.95
+  },
+  {
+   "word": "Nottingham",
+   "start": 17.21,
+   "end": 17.73
+  },
+  {
+   "word": "Forest",
+   "start": 17.75,
+   "end": 18.202
+  },
+  {
+   "word": "have",
+   "start": 18.222,
+   "end": 18.471
+  },
+  {
+   "word": "won",
+   "start": 18.491,
+   "end": 18.741
+  },
+  {
+   "word": "one",
+   "start": 18.761,
+   "end": 19.011
+  },
+  {
+   "word": "of",
+   "start": 19.031,
+   "end": 19.146
+  },
+  {
+   "word": "their",
+   "start": 19.166,
+   "end": 19.348
+  },
+  {
+   "word": "eight",
+   "start": 19.368,
+   "end": 19.618
+  },
+  {
+   "word": "away",
+   "start": 19.638,
+   "end": 19.955
+  },
+  {
+   "word": "games.",
+   "start": 19.975,
+   "end": 20.36
+  },
+  {
+   "word": "Manchester",
+   "start": 20.56,
+   "end": 21.284
+  },
+  {
+   "word": "United",
+   "start": 21.304,
+   "end": 22.029
+  },
+  {
+   "word": "to",
+   "start": 22.049,
+   "end": 22.252
+  },
+  {
+   "word": "win.",
+   "start": 22.272,
+   "end": 22.55
+  },
+  {
+   "word": "Which",
+   "start": 22.81,
+   "end": 23.09
+  },
+  {
+   "word": "leg",
+   "start": 23.11,
+   "end": 23.33
+  },
+  {
+   "word": "breaks",
+   "start": 23.35,
+   "end": 23.75
+  },
+  {
+   "word": "first?",
+   "start": 23.77,
+   "end": 24.11
+  },
+  {
+   "word": "Comment",
+   "start": 24.31,
+   "end": 24.83
+  },
+  {
+   "word": "your",
+   "start": 24.85,
+   "end": 25.061
+  },
+  {
+   "word": "pick.",
+   "start": 25.081,
+   "end": 25.37
+  }
+ ],
+ "duration": 25.59
+}

@@ -84,6 +84,10 @@ import { NP052Spot } from './spotlights/NP052';
 import { spec as np052 } from './spotlights/np052';
 import { NP057Spot } from './spotlights/NP057';
 import { spec as np057 } from './spotlights/np057';
+import { NP059Card } from './cards/NP059';
+import { spec as np059 } from './cards/np059';
+import { NP060Spot } from './spotlights/NP060';
+import { spec as np060 } from './spotlights/np060';
 import { spec as np033 } from './spotlights/np033';
 import { spec as np028 } from './spotlights/np028';
 import { spec as np019 } from './spotlights/np019';
@@ -179,6 +183,10 @@ export const RemotionRoot: React.FC = () => (
     <Still id='NP052XT' component={() => <XSpotlight spec={np052} tall />} width={1080} height={1350} />
     <Composition id='NP057' component={NP057Spot} durationInFrames={spotlightFrames(np057)} fps={30} width={1080} height={1920} />
     <Still id='NP057XT' component={() => <XSpotlight spec={np057} tall />} width={1080} height={1350} />
+    <Composition id='NP059' component={NP059Card} durationInFrames={cardFrames(np059)} fps={30} width={1080} height={1920} />
+    <Still id='NP059XT' component={() => <XCard spec={np059} tall />} width={1080} height={1350} />
+    <Composition id='NP060' component={NP060Spot} durationInFrames={spotlightFrames(np060)} fps={30} width={1080} height={1920} />
+    <Still id='NP060XT' component={() => <XSpotlight spec={np060} tall />} width={1080} height={1350} />
     <Composition id='NP021' component={NP021Res} durationInFrames={resultsFrames(np021)} fps={30} width={1080} height={1920} />
     <Composition id='NP022' component={NP022Res} durationInFrames={resultsFrames(np022)} fps={30} width={1080} height={1920} />
     <Still id='NP022X0' component={() => <XResults spec={np022} card={0} tall />} width={1080} height={1350} />
