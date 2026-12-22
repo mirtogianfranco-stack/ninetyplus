@@ -1,0 +1,8 @@
+{
+ "picks": [
+  {"card": "Premier League card", "label": "Brentford win or draw at Ipswich", "league": "eng.1", "date": "20261226", "home": "Ipswich", "away": "Brentford", "type": "win_or_draw", "team": "away"},
+  {"card": "Premier League card", "label": "Everton win or draw v Sunderland", "league": "eng.1", "date": "20261226", "home": "Everton", "away": "Sunderland", "type": "win_or_draw", "team": "home"},
+  {"card": "Premier League card", "label": "Man United to win v Forest", "league": "eng.1", "date": "20261227", "home": "Manchester United", "away": "Nottingham Forest", "type": "win", "team": "home"},
+  {"card": "Pick of the Weekend #8", "label": "Arsenal to win at Palace", "league": "eng.1", "date": "20261227", "home": "Crystal Palace", "away": "Arsenal", "type": "win", "team": "away"}
+ ]
+}
