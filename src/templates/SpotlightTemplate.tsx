@@ -15,7 +15,8 @@ export type SpotlightSpec = {
   topline: string;                                  // small line above everything, e.g. 'NINETY PLUS · RECORD 21-8'
   mark: { small: string; big: string; seal?: string; stripe?: [string, string] };  // PICK OF THE / WEEKEND / #2
   badge: string;                                    // chip on each scene header, e.g. 'PICK OF THE WEEKEND #2'
-  matchup: { h: string; a: string; line: string; sep?: string };  // crest keys + 'SERIE A · SAT 2:45 PM ET'; sep '+' for a two-game double (default 'V')
+  matchup: { h: string; a: string; line: string; sep?: string };
+  hook?: [string, string];   // big two-line hook text on frame 0 (line 2 in gold)  // crest keys + 'SERIE A · SAT 2:45 PM ET'; sep '+' for a two-game double (default 'V')
   scenes: { from: number; crest: string; glow: string; label: string; claim: [string, string, string?]; claimColor?: 'gold' | 'red' | 'sky'; dim?: boolean; devices: Device[] }[];
   reveal: { from: number; pills: { text: string; word: number }[] };
   outro: { from: number; record?: { word: number; label: string; value: string }; banners: { word: number; text: string; highlight?: string; until?: number }[] };
@@ -76,6 +77,13 @@ export const SpotlightTemplate: React.FC<{ spec: SpotlightSpec }> = ({ spec }) =
     );
   };
 
+  const Hook: React.FC<{ lines: [string, string]; top: number }> = ({ lines, top }) => (
+    <div style={{ position: 'absolute', left: 40, right: 40, top, textAlign: 'center', fontFamily: D(), fontSize: 100, lineHeight: 0.95, color: '#fff', transform: 'scale(' + (1 + Math.sin(f / 9) * 0.012) + ') skewX(-6deg)', textShadow: '0 8px 30px rgba(0,0,0,0.85), 0 6px 0 rgba(0,0,0,0.6)' }}>
+      <div>{lines[0]}</div>
+      <div style={{ color: GOLD, filter: 'drop-shadow(0 0 18px rgba(255,210,63,0.55))' }}>{lines[1]}</div>
+    </div>
+  );
+
   const Matchup: React.FC<{ from: number; top: number; size?: number }> = ({ from, top, size = 300 }) => {
     const s = useSpring(from, theme.spring.smooth);
     const b = Math.sin(f / 30) * 6;
@@ -97,9 +105,9 @@ export const SpotlightTemplate: React.FC<{ spec: SpotlightSpec }> = ({ spec }) =
     if (f < a) return null;
     const c = COL[d.color ?? 'gold'];
     return (
-      <div style={{ position: 'absolute', left: 90, top: d.top ?? 700, display: 'flex', alignItems: 'center', gap: 22, opacity: Math.min(1, s * 2), transform: 'scale(' + interpolate(s, [0, 0.6, 1], [1.5, 0.96, 1], CL) + ')', transformOrigin: '0 50%' }}>
-        <div style={{ fontFamily: D(), fontSize: 200, lineHeight: 0.9, color: c, textShadow: '0 0 30px ' + c + '99, 0 8px 0 rgba(0,0,0,0.5)' }}>{d.value}</div>
-        <div style={{ fontFamily: HV(), fontSize: 30, letterSpacing: 2, color: '#fff', maxWidth: 300, lineHeight: 1.15 }}>{d.label}</div>
+      <div style={{ position: 'absolute', left: 90, top: (d.top ?? 700) + 20, display: 'flex', alignItems: 'center', gap: 22, opacity: Math.min(1, s * 2), transform: 'scale(' + interpolate(s, [0, 0.6, 1], [1.5, 0.96, 1], CL) + ')', transformOrigin: '0 50%' }}>
+        <div style={{ fontFamily: D(), fontSize: 250, lineHeight: 0.9, color: c, textShadow: '0 0 30px ' + c + '99, 0 8px 0 rgba(0,0,0,0.5)' }}>{d.value}</div>
+        <div style={{ fontFamily: HV(), fontSize: 34, letterSpacing: 2, color: '#fff', maxWidth: 320, lineHeight: 1.15 }}>{d.label}</div>
       </div>
     );
   };
@@ -107,13 +115,13 @@ export const SpotlightTemplate: React.FC<{ spec: SpotlightSpec }> = ({ spec }) =
     const a = at(d.word);
     if (f < a) return null;
     return (
-      <div style={{ position: 'absolute', left: 90, top: d.top ?? 620, display: 'flex', flexDirection: 'column', gap: 10 }}>
-        {d.label ? <div style={{ fontFamily: HV(), fontSize: 24, letterSpacing: 3, color: 'rgba(255,255,255,0.8)' }}>{d.label}</div> : null}
+      <div style={{ position: 'absolute', left: 90, top: (d.top ?? 620) + 80, display: 'flex', flexDirection: 'column', gap: 12 }}>
+        {d.label ? <div style={{ fontFamily: HV(), fontSize: 30, letterSpacing: 3, color: 'rgba(255,255,255,0.9)' }}>{d.label}</div> : null}
         <div style={{ display: 'flex', gap: 10 }}>
           {d.results.map((r, i) => {
             const s = spring({ frame: f - a - i * 2, fps: FPS, config: theme.spring.snappy });
             const bg = r === 'W' || r === '✓' ? GREEN : r === 'D' || r === '–' ? '#8a8a8a' : RED;
-            return <div key={i} style={{ width: 62, height: 62, borderRadius: 12, background: bg, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: D(), fontSize: 38, color: '#0B0A0D', transform: 'scale(' + s + ')' }}>{r}</div>;
+            return <div key={i} style={{ width: 76, height: 76, borderRadius: 14, background: bg, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: D(), fontSize: 46, color: '#0B0A0D', transform: 'scale(' + s + ')' }}>{r}</div>;
           })}
         </div>
       </div>
@@ -144,8 +152,8 @@ export const SpotlightTemplate: React.FC<{ spec: SpotlightSpec }> = ({ spec }) =
     const hl = COL[sc.claimColor ?? 'gold'];
     return (
       <>
-        <div style={{ position: 'absolute', right: -260, top: 560, width: 760, height: 760, borderRadius: '50%', background: 'radial-gradient(circle, ' + sc.glow + ' 0%, rgba(0,0,0,0) 65%)', opacity: s }} />
-        <Img src={crest(sc.crest)} style={{ position: 'absolute', right: -140, top: 640, width: 560, height: 560, objectFit: 'contain', opacity: s, transform: 'translateX(' + interpolate(s, [0, 1], [240, 0]) + 'px) rotate(' + (8 - (f - from) * 0.02) + 'deg) scale(' + (1 + (f - from) * 0.0008) + ')', filter: 'drop-shadow(0 0 50px ' + sc.glow + ') drop-shadow(0 30px 40px rgba(0,0,0,0.7))' + (sc.dim ? ' grayscale(0.6) brightness(0.6)' : '') }} />
+        <div style={{ position: 'absolute', right: -200, top: 560, width: 700, height: 700, borderRadius: '50%', background: 'radial-gradient(circle, ' + sc.glow + ' 0%, rgba(0,0,0,0) 65%)', opacity: s }} />
+        <Img src={crest(sc.crest)} style={{ position: 'absolute', right: -80, top: 630, width: 490, height: 490, objectFit: 'contain', opacity: s, transform: 'translateX(' + interpolate(s, [0, 1], [240, 0]) + 'px) rotate(' + (8 - (f - from) * 0.02) + 'deg) scale(' + (1 + (f - from) * 0.0008) + ')', filter: 'drop-shadow(0 0 50px ' + sc.glow + ') drop-shadow(0 30px 40px rgba(0,0,0,0.7))' + (sc.dim ? ' grayscale(0.6) brightness(0.6)' : '') }} />
         <div style={{ position: 'absolute', top: 280, left: 90, right: 90, display: 'flex', alignItems: 'center', gap: 14, opacity: s }}>
           <div style={{ background: GOLD, color: '#0B0A0D', fontFamily: HV(), fontSize: 26, letterSpacing: 3, padding: '8px 16px', borderRadius: 8 }}>{spec.badge}</div>
           <div style={{ fontFamily: HV(), fontSize: 22, color: 'rgba(255,255,255,0.75)', letterSpacing: 3 }}>{sc.label}</div>
@@ -182,7 +190,7 @@ export const SpotlightTemplate: React.FC<{ spec: SpotlightSpec }> = ({ spec }) =
     const s = spring({ frame: f - Math.round(W[i].start * FPS), fps: FPS, config: theme.spring.snappy });
     const em = emph.has(w);
     return (
-      <div style={{ position: 'absolute', top: 1330, left: 0, right: 0, textAlign: 'center', fontFamily: em ? D() : HV(), fontSize: em ? 128 : 92, color: '#fff', transform: 'scale(' + interpolate(s, [0, 1], [0.85, 1]) + ')', ...(em ? { backgroundImage: 'linear-gradient(180deg, #FFFFFF 30%, ' + GOLD + ')', WebkitBackgroundClip: 'text', backgroundClip: 'text', WebkitTextFillColor: 'transparent', filter: 'drop-shadow(0 0 18px rgba(255,210,63,0.8))' } : { textShadow: '0 6px 0 rgba(0,0,0,0.6), 0 0 20px rgba(0,0,0,0.6)' }) }}>{w.replace(/[.,?!]$/, '')}</div>
+      <div style={{ position: 'absolute', top: 1400, left: 0, right: 0, textAlign: 'center', fontFamily: em ? D() : HV(), fontSize: em ? 128 : 92, color: '#fff', transform: 'scale(' + interpolate(s, [0, 1], [0.85, 1]) + ')', ...(em ? { backgroundImage: 'linear-gradient(180deg, #FFFFFF 30%, ' + GOLD + ')', WebkitBackgroundClip: 'text', backgroundClip: 'text', WebkitTextFillColor: 'transparent', filter: 'drop-shadow(0 0 18px rgba(255,210,63,0.8))' } : { textShadow: '0 6px 0 rgba(0,0,0,0.6), 0 0 20px rgba(0,0,0,0.6)' }) }}>{w.replace(/[.,?!]$/, '')}</div>
     );
   };
 
@@ -206,6 +214,7 @@ export const SpotlightTemplate: React.FC<{ spec: SpotlightSpec }> = ({ spec }) =
         <Scene from={0} to={starts[0]}>
           <Mark from={-10} top={330} />
           <Matchup from={-8} top={720} />
+          {spec.hook ? <Hook lines={spec.hook} top={1130} /> : null}
         </Scene>
         {spec.scenes.map((_, i) => <Scene key={i} from={starts[i]} to={i + 1 < starts.length ? starts[i + 1] : R0}><CrestHero i={i} /></Scene>)}
         <Scene from={R0} to={O0}>

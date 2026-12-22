@@ -41,6 +41,7 @@ export const spec: CardSpec = {
   ],
   outroWord: 61,
   commentWord: 65,
+  hook: ['TWO TEAMS THAT', 'HARDLY EVER LOSE'],
   tints: ['#5a0a0a', '#5a0a0a', '#0a2a5a', '#5a0a0a', '#5a0a0a'],
   emph: ['HARDLY', 'LOSE.', 'COMMENT'],
 };

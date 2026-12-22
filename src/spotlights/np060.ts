@@ -11,6 +11,7 @@ export const spec: SpotlightSpec = {
   mark: { small: 'PICK OF THE', big: 'WEEKEND', seal: '#8' },
   badge: 'PICK OF THE WEEKEND #8',
   matchup: { h: 'cry', a: 'ars', line: 'PREMIER LEAGUE · SUN 2:00 PM ET' },
+  hook: ['THE LEADERS', 'HIT THE ROAD'],
   scenes: [
     { from: 12, crest: 'ars', glow: 'rgba(239,1,7,0.85)', label: 'ARSENAL · AWAY GAMES', claim: ['ARSENAL', 'TOP OF', 'THE LEAGUE'],
       devices: [

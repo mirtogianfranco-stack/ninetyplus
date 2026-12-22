@@ -23,6 +23,7 @@ const kind = spec.kind ?? 'card';
 const crests = new Set();
 const imgs = new Set();
 const texts = [];
+if (spec.hook) texts.push(spec.hook.join(' '));
 const beatsIdx = [0];
 const BIG_MIN = 1.8, OTHER_MIN = 1.2;
 const devCheck = (devs, from, end, where) => {

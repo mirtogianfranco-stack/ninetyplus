@@ -35,6 +35,7 @@ export type CardSpec = {
   outroChip?: { word: number; text: string; highlight?: string; crest?: string; until?: number };
   commentWord: number;                            // COMMENT YOUR PICK banner
   commentText?: string;
+  hook?: [string, string];                       // big two-line hook text on frame 0 (line 2 in gold)
   badge?: string;                                // replaces 'PICK' in the 'PICK 1 OF 4' tag (e.g. 'STORY' for a news Short)
   tints?: string[];                               // hook, each pick, outro
   emph?: string[];                                // caption words (upper case, with punctuation) shown big
@@ -94,6 +95,13 @@ export const CardTemplate: React.FC<{ spec: CardSpec }> = ({ spec }) => {
     );
   };
 
+  const Hook: React.FC<{ lines: [string, string]; top: number }> = ({ lines, top }) => (
+    <div style={{ position: 'absolute', left: 40, right: 40, top, textAlign: 'center', fontFamily: D(), fontSize: 108, lineHeight: 0.95, color: '#fff', transform: 'scale(' + (1 + Math.sin(f / 9) * 0.012) + ') skewX(-6deg)', textShadow: '0 8px 30px rgba(0,0,0,0.85), 0 6px 0 rgba(0,0,0,0.6)' }}>
+      <div>{lines[0]}</div>
+      <div style={{ color: GOLD, filter: 'drop-shadow(0 0 18px rgba(255,210,63,0.55))' }}>{lines[1]}</div>
+    </div>
+  );
+
   const Card: React.FC<{ from: number }> = ({ from }) => {
     const s = useSpring(from, theme.spring.smooth);
     return (
@@ -134,9 +142,9 @@ export const CardTemplate: React.FC<{ spec: CardSpec }> = ({ spec }) => {
     if (f < a) return null;
     const color = COLORS[d.color ?? 'gold'];
     return (
-      <div style={{ position: 'absolute', left: 90, top: d.top ?? 720, display: 'flex', alignItems: 'baseline', gap: 18, opacity: Math.min(1, s * 2), transform: 'scale(' + interpolate(s, [0, 0.6, 1], [1.5, 0.96, 1], CL) + ')', transformOrigin: '0 50%' }}>
-        <div style={{ fontFamily: D(), fontSize: 190, lineHeight: 0.9, color, textShadow: '0 0 30px ' + color + '99, 0 8px 0 rgba(0,0,0,0.5)' }}>{d.value}</div>
-        <div style={{ fontFamily: HV(), fontSize: 26, letterSpacing: 2, color: '#fff', maxWidth: 270, lineHeight: 1.15 }}>{d.label}</div>
+      <div style={{ position: 'absolute', left: 90, top: (d.top ?? 720) + 10, display: 'flex', alignItems: 'baseline', gap: 18, opacity: Math.min(1, s * 2), transform: 'scale(' + interpolate(s, [0, 0.6, 1], [1.5, 0.96, 1], CL) + ')', transformOrigin: '0 50%' }}>
+        <div style={{ fontFamily: D(), fontSize: 250, lineHeight: 0.9, color, textShadow: '0 0 30px ' + color + '99, 0 8px 0 rgba(0,0,0,0.5)' }}>{d.value}</div>
+        <div style={{ fontFamily: HV(), fontSize: 32, letterSpacing: 2, color: '#fff', maxWidth: 300, lineHeight: 1.15 }}>{d.label}</div>
       </div>
     );
   };
@@ -160,13 +168,13 @@ export const CardTemplate: React.FC<{ spec: CardSpec }> = ({ spec }) => {
     const a = at(d.word);
     if (f < a) return null;
     return (
-      <div style={{ position: 'absolute', left: 90, top: d.top ?? 740, display: 'flex', flexDirection: 'column', gap: 10 }}>
-        <div style={{ fontFamily: HV(), fontSize: 24, letterSpacing: 3, color: 'rgba(255,255,255,0.8)' }}>{d.label}</div>
+      <div style={{ position: 'absolute', left: 90, top: (d.top ?? 740) + 50, display: 'flex', flexDirection: 'column', gap: 12 }}>
+        <div style={{ fontFamily: HV(), fontSize: 30, letterSpacing: 3, color: 'rgba(255,255,255,0.9)' }}>{d.label}</div>
         <div style={{ display: 'flex', gap: 10 }}>
           {d.results.map((r, i) => {
             const s = spring({ frame: f - a - i * 2, fps: FPS, config: theme.spring.snappy });
             const bg = r === 'W' || r === '✓' ? GREEN : r === 'D' || r === '–' ? '#8a8a8a' : RED;
-            return <div key={i} style={{ width: 62, height: 62, borderRadius: 12, background: bg, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: D(), fontSize: 36, color: '#0B0A0D', transform: 'scale(' + s + ')' }}>{r}</div>;
+            return <div key={i} style={{ width: 76, height: 76, borderRadius: 14, background: bg, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: D(), fontSize: 46, color: '#0B0A0D', transform: 'scale(' + s + ')' }}>{r}</div>;
           })}
         </div>
       </div>
@@ -185,8 +193,8 @@ export const CardTemplate: React.FC<{ spec: CardSpec }> = ({ spec }) => {
           <Img src={pic(p.hero.img)} style={{ position: 'absolute', right: -170, top: 560, width: 900, opacity: s, transform: 'translateX(' + interpolate(s, [0, 1], [260, 0]) + 'px) scale(' + (1 + (f - from) * 0.0006) + ')', transformOrigin: '50% 100%', filter: 'drop-shadow(-16px 0 36px ' + p.hero.glow + ') contrast(1.06)' }} />
         ) : (
           <>
-            <div style={{ position: 'absolute', right: -260, top: 600, width: 720, height: 720, borderRadius: '50%', background: 'radial-gradient(circle, ' + p.hero.glow + ' 0%, rgba(0,0,0,0) 65%)', opacity: s }} />
-            <Img src={crest(p.hero.crest ?? p.h)} style={{ position: 'absolute', right: -150, top: 680, width: 520, height: 520, objectFit: 'contain', opacity: s, transform: 'translateX(' + interpolate(s, [0, 1], [240, 0]) + 'px) rotate(' + (8 - (f - from) * 0.02) + 'deg) scale(' + (1 + (f - from) * 0.0008) + ')', filter: 'drop-shadow(0 0 50px ' + p.hero.glow + ') drop-shadow(0 30px 40px rgba(0,0,0,0.7))' }} />
+            <div style={{ position: 'absolute', right: -200, top: 580, width: 680, height: 680, borderRadius: '50%', background: 'radial-gradient(circle, ' + p.hero.glow + ' 0%, rgba(0,0,0,0) 65%)', opacity: s }} />
+            <Img src={crest(p.hero.crest ?? p.h)} style={{ position: 'absolute', right: -80, top: 640, width: 470, height: 470, objectFit: 'contain', opacity: s, transform: 'translateX(' + interpolate(s, [0, 1], [240, 0]) + 'px) rotate(' + (8 - (f - from) * 0.02) + 'deg) scale(' + (1 + (f - from) * 0.0008) + ')', filter: 'drop-shadow(0 0 50px ' + p.hero.glow + ') drop-shadow(0 30px 40px rgba(0,0,0,0.7))' }} />
           </>
         )}
         <div style={{ position: 'absolute', top: 280, left: 90, right: 90, display: 'flex', alignItems: 'center', gap: 14, opacity: s }}>
@@ -199,11 +207,11 @@ export const CardTemplate: React.FC<{ spec: CardSpec }> = ({ spec }) => {
         <div style={{ position: 'absolute', top: 360, left: 86, width: 680, fontFamily: D(), fontSize: 96, lineHeight: 0.95, color: '#fff', textShadow: '0 8px 30px rgba(0,0,0,0.8)', transform: 'skewX(-6deg) translateY(' + interpolate(s, [0, 1], [40, 0]) + 'px)', opacity: s }}>
           {p.claim[0]}<br /><span style={{ color: hl }}>{p.claim[1]}</span>{p.claim[2] ? <><br />{p.claim[2]}</> : null}
         </div>
-        <div style={{ position: 'absolute', left: 0, right: 0, top: 1150, bottom: 0, background: 'linear-gradient(180deg, rgba(11,10,13,0), rgba(11,10,13,0.95) 35%)' }} />
+        <div style={{ position: 'absolute', left: 0, right: 0, top: 1210, bottom: 0, background: 'linear-gradient(180deg, rgba(11,10,13,0), rgba(11,10,13,0.95) 35%)' }} />
         {p.devices.map((d, k) => d.kind === 'big' ? <Big key={k} d={d} /> : d.kind === 'chips' ? <Chips key={k} d={d} /> : <Form key={k} d={d} />)}
         {f >= pa ? (
-          <div style={{ position: 'absolute', left: 90, top: 1120, display: 'flex', alignItems: 'center', background: 'linear-gradient(180deg, ' + GREEN + ', #15803d)', borderRadius: 22, padding: '14px 30px', boxShadow: '0 16px 40px rgba(34,197,94,0.45)', transform: 'scale(' + interpolate(ps, [0, 0.6, 1], [1.6, 0.95, 1], CL) + ') rotate(-2deg)', opacity: Math.min(1, ps * 2) }}>
-            <div style={{ fontFamily: D(), fontSize: 72, color: '#0B0A0D', whiteSpace: 'nowrap' }}>{p.pill}</div>
+          <div style={{ position: 'absolute', left: 90, top: 1190, display: 'flex', alignItems: 'center', background: 'linear-gradient(180deg, ' + GREEN + ', #15803d)', borderRadius: 22, padding: '14px 30px', boxShadow: '0 16px 40px rgba(34,197,94,0.45)', transform: 'scale(' + interpolate(ps, [0, 0.6, 1], [1.6, 0.95, 1], CL) + ') rotate(-2deg)', opacity: Math.min(1, ps * 2) }}>
+            <div style={{ fontFamily: D(), fontSize: p.pill.length > 18 ? 76 : 86, color: '#0B0A0D', whiteSpace: 'nowrap' }}>{p.pill}</div>
           </div>
         ) : null}
       </>
@@ -220,7 +228,7 @@ export const CardTemplate: React.FC<{ spec: CardSpec }> = ({ spec }) => {
     const s = spring({ frame: f - Math.round(W[i].start * FPS), fps: FPS, config: theme.spring.snappy });
     const em = emph.has(w);
     return (
-      <div style={{ position: 'absolute', top: 1330, left: 0, right: 0, textAlign: 'center', fontFamily: em ? D() : HV(), fontSize: em ? 128 : 92, color: '#fff', transform: 'scale(' + interpolate(s, [0, 1], [0.85, 1]) + ')', ...(em ? { backgroundImage: 'linear-gradient(180deg, #FFFFFF 30%, ' + RED + ')', WebkitBackgroundClip: 'text', backgroundClip: 'text', WebkitTextFillColor: 'transparent', filter: 'drop-shadow(0 0 18px ' + RED + ')' } : { textShadow: '0 6px 0 rgba(0,0,0,0.6), 0 0 20px rgba(0,0,0,0.6)' }) }}>{w.replace(/[.,?!]$/, '')}</div>
+      <div style={{ position: 'absolute', top: 1400, left: 0, right: 0, textAlign: 'center', fontFamily: em ? D() : HV(), fontSize: em ? 128 : 92, color: '#fff', transform: 'scale(' + interpolate(s, [0, 1], [0.85, 1]) + ')', ...(em ? { backgroundImage: 'linear-gradient(180deg, #FFFFFF 30%, ' + RED + ')', WebkitBackgroundClip: 'text', backgroundClip: 'text', WebkitTextFillColor: 'transparent', filter: 'drop-shadow(0 0 18px ' + RED + ')' } : { textShadow: '0 6px 0 rgba(0,0,0,0.6), 0 0 20px rgba(0,0,0,0.6)' }) }}>{w.replace(/[.,?!]$/, '')}</div>
     );
   };
 
@@ -242,6 +250,7 @@ export const CardTemplate: React.FC<{ spec: CardSpec }> = ({ spec }) => {
       <Scene from={0} to={starts[0]}>
         <Fan from={-12} />
         <Card from={-14} />
+        {spec.hook ? <Hook lines={spec.hook} top={1120} /> : null}
         <div style={{ position: 'absolute', top: 260, left: 0, right: 0, textAlign: 'center', fontFamily: HV(), fontSize: 30, letterSpacing: 6, color: 'rgba(255,255,255,0.85)' }}>NINETY PLUS · RECORD <span style={{ color: GOLD }}>{spec.record}</span></div>
       </Scene>
       {spec.picks.map((p, i) => (
